@@ -238,7 +238,7 @@
         "secureRest": "Repos sécurisé",
         "medicalRest": "Repos médicalisé",
         "damage": "dégâts",
-        "classes": "Classe et talents",
+        "classes": "Classes et Talents",
         "talents": "Talents",
         "osmose": "Osmose",
         "miscEquipment": "Divers"
@@ -247,8 +247,8 @@
     },
     "Settings": {
       "enableClasses": {
-        "name": "Classe et talents",
-        "hint": "Permet aux joueurs d'accéder à l'onglet Classe et talents sur la fiche de personnage."
+        "name": "Classes et Talents",
+        "hint": "Permet aux joueurs d'accéder à l'onglet Classes et Talents sur la fiche de personnage."
       },
       "revealArtefactCapacities": {
         "name": "Dévoiler les capacités des artefacts",

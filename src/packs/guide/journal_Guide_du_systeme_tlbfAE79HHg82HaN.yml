@@ -23,7 +23,7 @@ pages:
           <ul>
             <li>@UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.B5mvayI7qCFZcDBz]{Réglages} : le réglage du monde et la configuration des scènes et des tokens.</li>
             <li>@UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.AjSC5t5kjsmsNFZq]{Le Personnage} : la fiche des donjexeurs, l'équipement et les repos.</li>
-            <li>@UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.mdWehQH6tzWz2xyA]{Classes, talents et artefacts} : l'onglet Classe et talents, l'Osmose et les artefacts.</li>
+            <li>@UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.mdWehQH6tzWz2xyA]{Classes, talents et artefacts} : l'onglet Classes et Talents, l'Osmose et les artefacts.</li>
             <li>@UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.01Y5Jr6ZBUXkRBYz]{La Rencontre} : la fiche des Monstres et des PNJ, et leurs attaques.</li>
             <li>@UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.H6d2D2QVYtF1Kwbx]{Jets et messages} : les sauvegardes, les dégâts et les cartes du tchat.</li>
             <li>@UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.EDrxwaqLnf5XCESY]{Combat et macros} : le suivi de combat et la barre de macros.</li>
@@ -101,9 +101,9 @@ pages:
               <th>Effet</th>
             </tr>
             <tr>
-              <td><strong>Classe et talents</strong></td>
+              <td><strong>Classes et Talents</strong></td>
               <td>
-                Désactivé par défaut. Une fois activé, les joueurs voient l'onglet <strong>Classe et talents</strong> de leur fiche, ainsi que les <strong>artefacts</strong> dans
+                Désactivé par défaut. Une fois activé, les joueurs voient l'onglet <strong>Classes et Talents</strong> de leur fiche, ainsi que les <strong>artefacts</strong> dans
                 l'onglet Équipement. Le MJ voit toujours cet onglet et ces artefacts, que le réglage soit actif ou non : il peut préparer les classes avant de les révéler.
                 Changer ce réglage recharge le monde.
               </td>
@@ -205,7 +205,7 @@ pages:
           <ul>
             <li><strong>Biographie</strong> : un texte libre.</li>
             <li><strong>Équipement</strong> (ouvert par défaut) : les objets, les armures, les armes et, si les classes sont actives, les artefacts.</li>
-            <li><strong>Classe et talents</strong> : les classes, les talents et l'Osmose (voir @UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.mdWehQH6tzWz2xyA]{Classes, talents et artefacts}). Visible des joueurs seulement si le réglage est actif.</li>
+            <li><strong>Classes et Talents</strong> : les classes, les talents et l'Osmose (voir @UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.mdWehQH6tzWz2xyA]{Classes, talents et artefacts}). Visible des joueurs seulement si le réglage est actif.</li>
           </ul>
 
           <h2>Les repos</h2>
@@ -345,10 +345,10 @@ pages:
       format: 1
       content: |-
         <div class="dg-guide">
-          <h2>Classe et talents</h2>
-          <div class="guide-image"><img src="systems/dangerousgary/assets/guide/fiche-personnage-classes.webp" alt="Onglet Classe et talents" /></div>
+          <h2>Classes et Talents</h2>
+          <div class="guide-image"><img src="systems/dangerousgary/assets/guide/fiche-personnage-classes.webp" alt="Onglet Classes et Talents" /></div>
           <p>
-            L'onglet <strong>Classe et talents</strong> n'apparaît aux joueurs que si le réglage <strong>Classe et talents</strong> est actif (voir @UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.B5mvayI7qCFZcDBz]{Réglages}). Il présente
+            L'onglet <strong>Classes et Talents</strong> n'apparaît aux joueurs que si le réglage <strong>Classes et Talents</strong> est actif (voir @UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.B5mvayI7qCFZcDBz]{Réglages}). Il présente
             les neuf classes, chacune avec son niveau (0 à 9) et ses talents, triés par niveau. En mode Lecture, seules les classes où le personnage a des niveaux sont
             affichées ; en mode Écriture, les neuf classes le sont, pour pouvoir y déposer des talents. Chaque classe est liée à une caractéristique, indiquée entre
             parenthèses :
@@ -942,7 +942,7 @@ pages:
               <td colspan="2">Applique ce repos (Pause, Repos, Repos sécurisé ou médicalisé)</td>
             </tr>
             <tr>
-              <td>Talent (onglet Classe et talents)</td>
+              <td>Talent (onglet Classes et Talents)</td>
               <td colspan="2">Sauvegarde de classe du talent, avec perte de points de vie en cas d'échec</td>
             </tr>
           </table>
