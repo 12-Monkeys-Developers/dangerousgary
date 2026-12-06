@@ -1,5 +1,6 @@
 # 1.4.5
 
+- Technique : l'utilisation d'une capacité d'artefact devient une méthode publique de l'acteur, actor.useArtefactCapacity(itemId, capacityKey), utilisée par la fiche de personnage et utilisable par les modules (HUD…)
 - Onglet Classes et Talents : chaque classe a une icône, l'objet de son représentant dans le livre à la couleur de sa robe ; le libellé « Talents » disparaît, les talents sont en retrait sous le nom de leur classe, et le dé de chaque talent est aligné sous la valeur du niveau
 - L'onglet et le réglage « Classe et talents » s'appellent désormais « Classes et Talents »
 - Onglet Équipement : l'infobulle de description d'un équipement ou d'un artefact, et celle d'un artefact inutilisable, s'affichent au-dessus de la ligne

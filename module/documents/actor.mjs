@@ -92,6 +92,33 @@ export default class DangerousGaryActor extends Actor {
   }
 
   /**
+   * Utilise une capacité d'un artefact porté : publie dans le tchat la carte de la capacité (image et nom de l'artefact,
+   * niveau et description de la capacité). Une capacité que l'utilisateur ne peut pas voir est ignorée
+   * (réglage « Dévoiler les capacités des artefacts »). Si seule la classe Assassin donne accès à la capacité, la carte est
+   * réservée au MJ. Appelée par la fiche de personnage et utilisable par les modules (HUD…).
+   * @param {string} itemId L'id de l'artefact sur l'acteur.
+   * @param {string} capacityKey La clé de la capacité ("1", "2" ou "3").
+   * @returns {Promise<ChatMessage|undefined>} Le message publié, ou rien si la capacité n'est pas accessible.
+   */
+  async useArtefactCapacity(itemId, capacityKey) {
+    const item = this.items.get(itemId)
+    if (item?.type !== "artefact") return
+    const capacity = item.system.artefactCapacities[capacityKey]
+    if (!capacity || !item.system.visibleCapacities().some(([key]) => key === capacityKey)) return
+    const enrichedDescription = await foundry.applications.ux.TextEditor.implementation.enrichHTML(capacity.description, { async: true })
+    const chatData = {
+      itemName: item.name,
+      itemImg: item.img,
+      capacityLevel: capacity.level,
+      capacityDescription: enrichedDescription,
+    }
+    const chat = await new DangerousGaryChat(this).withTemplate("systems/dangerousgary/templates/artefact-use.hbs").withData(chatData).create()
+    const assassinUse = item.system.allowedClasses.has("assassin") && item.system.bestClassLevel(this, { isGM: false }) < capacity.level
+    if (chat) await chat.display(assassinUse ? { messageMode: "gm" } : {})
+    return chat?.chat
+  }
+
+  /**
    * Sauvegarde de Force après des dégâts qui entament la Force (livre de base p. 58) : ratée, le personnage subit un choc
    * et bascule dans l'inconscience (état Inconscient).
    * @returns {Promise<{roll: Roll, total: number, success: boolean}|undefined>}

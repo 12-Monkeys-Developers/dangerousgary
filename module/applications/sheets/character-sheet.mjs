@@ -1,5 +1,4 @@
 import { CLASS_ABILITIES, canManageAssassin, denyAssassin, isAssassinTalent, visibleAssassinHtml } from "../../assassin.mjs"
-import DangerousGaryChat from "../../chat.mjs"
 import DangerousGaryBaseActorSheet from "./base-actor-sheet.mjs"
 
 const { ux } = foundry.applications
@@ -489,25 +488,7 @@ export default class DangerousGaryCharacterSheet extends DangerousGaryBaseActorS
   }
 
   static async #onUseArtefact(event, target) {
-    const itemId = target.dataset.itemId
-    const capacityKey = target.dataset.capacityKey
-    const item = this.actor.items.get(itemId)
-    if (!item) return
-    const capacity = item.system.artefactCapacities[capacityKey]
-    if (!capacity || !item.system.visibleCapacities().some(([key]) => key === capacityKey)) return
-    const enrichedDescription = await foundry.applications.ux.TextEditor.implementation.enrichHTML(capacity.description, { async: true })
-    const chatData = {
-      itemName: item.name,
-      itemImg: item.img,
-      capacityLevel: capacity.level,
-      capacityDescription: enrichedDescription,
-    }
-    const chat = await new DangerousGaryChat(this.actor)
-      .withTemplate("systems/dangerousgary/templates/artefact-use.hbs")
-      .withData(chatData)
-      .create()
-    const assassinUse = item.system.allowedClasses.has("assassin") && item.system.bestClassLevel(this.actor, { isGM: false }) < capacity.level
-    if (chat) await chat.display(assassinUse ? { messageMode: "gm" } : {})
+    await this.actor.useArtefactCapacity(target.dataset.itemId, target.dataset.capacityKey)
   }
 
   static async #onRollClassSave(event, target) {
