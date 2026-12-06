@@ -107,14 +107,25 @@
         color: #000;
       }
 
-      .class-talents-label {
-        display: block;
-        font-size: 1.1rem;
-        color: var(--dg-text-red);
-        font-weight: 700;
+      // Icône de la classe, de la couleur de sa robe (livre de base : illustration des neuf classes)
+      .class-icon {
+        margin-right: 4px;
+
+        &.class-icon-bard { color: #e67e22; }
+        &.class-icon-cleric { color: #e75a9b; }
+        &.class-icon-druid { color: #2e7d32; }
+        &.class-icon-fighter { color: #c62828; }
+        &.class-icon-mage { color: #1565c0; }
+        &.class-icon-monk { color: #e0b000; }
+        // Robe blanche : icône blanche cernée de sombre, pour rester lisible sur le fond clair
+        &.class-icon-paladin { color: #fff; text-shadow: 0 0 1px #000, 0 0 1px #000, 0 0 2px #000; }
+        &.class-icon-ranger { color: #795548; }
+        &.class-icon-thief { color: #111; }
       }
 
+      // Les talents sont décalés par rapport au nom de la classe
       .class-talents {
+        padding-left: 10px;
         .talent {
           display: flex;
           justify-content: space-between;
@@ -127,8 +138,11 @@
             font-size: 0.9rem;
           }
 
+          // Même largeur que le niveau de la classe (40 px), contenu centré : le dé tombe sous la valeur du niveau
           .talent-controls {
             display: flex;
+            flex: 0 0 40px;
+            justify-content: center;
             gap: 4px;
             font-size: 0.8rem;
           }

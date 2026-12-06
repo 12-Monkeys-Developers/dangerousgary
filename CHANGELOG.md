@@ -1,5 +1,6 @@
 # 1.4.5
 
+- Onglet Classes et Talents : chaque classe a une icône, l'objet de son représentant dans le livre à la couleur de sa robe ; le libellé « Talents » disparaît, les talents sont en retrait sous le nom de leur classe, et le dé de chaque talent est aligné sous la valeur du niveau
 - L'onglet et le réglage « Classe et talents » s'appellent désormais « Classes et Talents »
 - Onglet Équipement : l'infobulle de description d'un équipement ou d'un artefact, et celle d'un artefact inutilisable, s'affichent au-dessus de la ligne
 - Onglet Équipement : un équipement ou un artefact qui a sa propre image (autre que l'image par défaut) l'affiche en icône devant son nom (pour un artefact, elle remplace la gemme) ; un clic sur l'icône, ou sur la gemme d'un artefact sans image, ouvre la fiche de l'objet

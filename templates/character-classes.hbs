@@ -22,10 +22,9 @@
       {{#if (or (not @root.locked) system.classes.cleric)}}
       <div class="class-cell">
         <div class="class-header">
-          <span class="class-name">{{localize "DANGEROUSGARY.Talent.Classes.cleric"}} ({{localize "DANGEROUSGARY.Labels.short.str"}})</span>
+          <span class="class-name"><i class="fa-solid fa-cross class-icon class-icon-cleric"></i> {{localize "DANGEROUSGARY.Talent.Classes.cleric"}} ({{localize "DANGEROUSGARY.Labels.short.str"}})</span>
           <span class="class-level">{{system.classes.cleric}}</span>
         </div>
-        <span class="class-talents-label">{{localize "DANGEROUSGARY.Labels.long.talents"}}</span>
         <div class="class-talents">
           {{#each talentsByClass.cleric as |talent|}}
             <div class="talent draggable" draggable="true" data-item-id="{{talent.id}}" data-drag-type="rollClassSave" data-talent-class="{{talent.system.talentClass}}">
@@ -46,10 +45,9 @@
       {{#if (or (not @root.locked) system.classes.fighter)}}
       <div class="class-cell">
         <div class="class-header">
-          <span class="class-name">{{localize "DANGEROUSGARY.Talent.Classes.fighter"}} ({{localize "DANGEROUSGARY.Labels.short.str"}})</span>
+          <span class="class-name"><i class="fa-solid fa-sword class-icon class-icon-fighter"></i> {{localize "DANGEROUSGARY.Talent.Classes.fighter"}} ({{localize "DANGEROUSGARY.Labels.short.str"}})</span>
           <span class="class-level">{{system.classes.fighter}}</span>
         </div>
-        <span class="class-talents-label">{{localize "DANGEROUSGARY.Labels.long.talents"}}</span>
         <div class="class-talents">
           {{#each talentsByClass.fighter as |talent|}}
             <div class="talent draggable" draggable="true" data-item-id="{{talent.id}}" data-drag-type="rollClassSave" data-talent-class="{{talent.system.talentClass}}">
@@ -70,10 +68,9 @@
       {{#if (or (not @root.locked) system.classes.paladin)}}
       <div class="class-cell">
         <div class="class-header">
-          <span class="class-name">{{localize "DANGEROUSGARY.Talent.Classes.paladin"}} ({{localize "DANGEROUSGARY.Labels.short.str"}})</span>
+          <span class="class-name"><i class="fa-solid fa-shield class-icon class-icon-paladin"></i> {{localize "DANGEROUSGARY.Talent.Classes.paladin"}} ({{localize "DANGEROUSGARY.Labels.short.str"}})</span>
           <span class="class-level">{{system.classes.paladin}}</span>
         </div>
-        <span class="class-talents-label">{{localize "DANGEROUSGARY.Labels.long.talents"}}</span>
         <div class="class-talents">
           {{#each talentsByClass.paladin as |talent|}}
             <div class="talent draggable" draggable="true" data-item-id="{{talent.id}}" data-drag-type="rollClassSave" data-talent-class="{{talent.system.talentClass}}">
@@ -94,10 +91,9 @@
       {{#if (or (not @root.locked) system.classes.druid)}}
       <div class="class-cell">
         <div class="class-header">
-          <span class="class-name">{{localize "DANGEROUSGARY.Talent.Classes.druid"}} ({{localize "DANGEROUSGARY.Labels.short.dex"}})</span>
+          <span class="class-name"><i class="fa-solid fa-sickle class-icon class-icon-druid"></i> {{localize "DANGEROUSGARY.Talent.Classes.druid"}} ({{localize "DANGEROUSGARY.Labels.short.dex"}})</span>
           <span class="class-level">{{system.classes.druid}}</span>
         </div>
-        <span class="class-talents-label">{{localize "DANGEROUSGARY.Labels.long.talents"}}</span>
         <div class="class-talents">
           {{#each talentsByClass.druid as |talent|}}
             <div class="talent draggable" draggable="true" data-item-id="{{talent.id}}" data-drag-type="rollClassSave" data-talent-class="{{talent.system.talentClass}}">
@@ -118,10 +114,9 @@
       {{#if (or (not @root.locked) system.classes.monk)}}
       <div class="class-cell">
         <div class="class-header">
-          <span class="class-name">{{localize "DANGEROUSGARY.Talent.Classes.monk"}} ({{localize "DANGEROUSGARY.Labels.short.dex"}})</span>
+          <span class="class-name"><i class="fa-solid fa-staff class-icon class-icon-monk"></i> {{localize "DANGEROUSGARY.Talent.Classes.monk"}} ({{localize "DANGEROUSGARY.Labels.short.dex"}})</span>
           <span class="class-level">{{system.classes.monk}}</span>
         </div>
-        <span class="class-talents-label">{{localize "DANGEROUSGARY.Labels.long.talents"}}</span>
         <div class="class-talents">
           {{#each talentsByClass.monk as |talent|}}
             <div class="talent draggable" draggable="true" data-item-id="{{talent.id}}" data-drag-type="rollClassSave" data-talent-class="{{talent.system.talentClass}}">
@@ -142,10 +137,9 @@
       {{#if (or (not @root.locked) system.classes.thief)}}
       <div class="class-cell">
         <div class="class-header">
-          <span class="class-name">{{localize "DANGEROUSGARY.Talent.Classes.thief"}} ({{localize "DANGEROUSGARY.Labels.short.dex"}})</span>
+          <span class="class-name"><i class="fa-solid fa-dagger class-icon class-icon-thief"></i> {{localize "DANGEROUSGARY.Talent.Classes.thief"}} ({{localize "DANGEROUSGARY.Labels.short.dex"}})</span>
           <span class="class-level">{{system.classes.thief}}</span>
         </div>
-        <span class="class-talents-label">{{localize "DANGEROUSGARY.Labels.long.talents"}}</span>
         <div class="class-talents">
           {{#each talentsByClass.thief as |talent|}}
             <div class="talent draggable" draggable="true" data-item-id="{{talent.id}}" data-drag-type="rollClassSave" data-talent-class="{{talent.system.talentClass}}">
@@ -166,10 +160,9 @@
       {{#if (or (not @root.locked) system.classes.bard)}}
       <div class="class-cell">
         <div class="class-header">
-          <span class="class-name">{{localize "DANGEROUSGARY.Talent.Classes.bard"}} ({{localize "DANGEROUSGARY.Labels.short.wil"}})</span>
+          <span class="class-name"><i class="fa-solid fa-guitar class-icon class-icon-bard"></i> {{localize "DANGEROUSGARY.Talent.Classes.bard"}} ({{localize "DANGEROUSGARY.Labels.short.wil"}})</span>
           <span class="class-level">{{system.classes.bard}}</span>
         </div>
-        <span class="class-talents-label">{{localize "DANGEROUSGARY.Labels.long.talents"}}</span>
         <div class="class-talents">
           {{#each talentsByClass.bard as |talent|}}
             <div class="talent draggable" draggable="true" data-item-id="{{talent.id}}" data-drag-type="rollClassSave" data-talent-class="{{talent.system.talentClass}}">
@@ -190,10 +183,9 @@
       {{#if (or (not @root.locked) system.classes.mage)}}
       <div class="class-cell">
         <div class="class-header">
-          <span class="class-name">{{localize "DANGEROUSGARY.Talent.Classes.mage"}} ({{localize "DANGEROUSGARY.Labels.short.wil"}})</span>
+          <span class="class-name"><i class="fa-solid fa-book class-icon class-icon-mage"></i> {{localize "DANGEROUSGARY.Talent.Classes.mage"}} ({{localize "DANGEROUSGARY.Labels.short.wil"}})</span>
           <span class="class-level">{{system.classes.mage}}</span>
         </div>
-        <span class="class-talents-label">{{localize "DANGEROUSGARY.Labels.long.talents"}}</span>
         <div class="class-talents">
           {{#each talentsByClass.mage as |talent|}}
             <div class="talent draggable" draggable="true" data-item-id="{{talent.id}}" data-drag-type="rollClassSave" data-talent-class="{{talent.system.talentClass}}">
@@ -214,10 +206,9 @@
       {{#if (or (not @root.locked) system.classes.ranger)}}
       <div class="class-cell">
         <div class="class-header">
-          <span class="class-name">{{localize "DANGEROUSGARY.Talent.Classes.ranger"}} ({{localize "DANGEROUSGARY.Labels.short.wil"}})</span>
+          <span class="class-name"><i class="fa-solid fa-telescope class-icon class-icon-ranger"></i> {{localize "DANGEROUSGARY.Talent.Classes.ranger"}} ({{localize "DANGEROUSGARY.Labels.short.wil"}})</span>
           <span class="class-level">{{system.classes.ranger}}</span>
         </div>
-        <span class="class-talents-label">{{localize "DANGEROUSGARY.Labels.long.talents"}}</span>
         <div class="class-talents">
           {{#each talentsByClass.ranger as |talent|}}
             <div class="talent draggable" draggable="true" data-item-id="{{talent.id}}" data-drag-type="rollClassSave" data-talent-class="{{talent.system.talentClass}}">
@@ -242,7 +233,6 @@
           <span class="class-name" data-tooltip="{{localize 'DANGEROUSGARY.Assassin.Save'}} : {{localize 'DANGEROUSGARY.Assassin.Formula'}}">{{localize "DANGEROUSGARY.Talent.Classes.assassin"}} ({{assassinSave}})</span>
           <span class="class-level">{{system.classes.assassin}}</span>
         </div>
-        <span class="class-talents-label">{{localize "DANGEROUSGARY.Labels.long.talents"}}</span>
         <div class="class-talents">
           {{#each talentsByClass.assassin as |talent|}}
             <div class="talent draggable" draggable="true" data-item-id="{{talent.id}}" data-drag-type="rollClassSave" data-talent-class="assassin">

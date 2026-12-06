@@ -1436,11 +1436,39 @@
   border-bottom: 2px solid var(--dg-text-red);
   color: #000;
 }
-.dangerousgary.actor.character .classes-panel .class-cell .class-talents-label {
-  display: block;
-  font-size: 1.1rem;
-  color: var(--dg-text-red);
-  font-weight: 700;
+.dangerousgary.actor.character .classes-panel .class-cell .class-icon {
+  margin-right: 4px;
+}
+.dangerousgary.actor.character .classes-panel .class-cell .class-icon.class-icon-bard {
+  color: #e67e22;
+}
+.dangerousgary.actor.character .classes-panel .class-cell .class-icon.class-icon-cleric {
+  color: #e75a9b;
+}
+.dangerousgary.actor.character .classes-panel .class-cell .class-icon.class-icon-druid {
+  color: #2e7d32;
+}
+.dangerousgary.actor.character .classes-panel .class-cell .class-icon.class-icon-fighter {
+  color: #c62828;
+}
+.dangerousgary.actor.character .classes-panel .class-cell .class-icon.class-icon-mage {
+  color: #1565c0;
+}
+.dangerousgary.actor.character .classes-panel .class-cell .class-icon.class-icon-monk {
+  color: #e0b000;
+}
+.dangerousgary.actor.character .classes-panel .class-cell .class-icon.class-icon-paladin {
+  color: #fff;
+  text-shadow: 0 0 1px #000, 0 0 1px #000, 0 0 2px #000;
+}
+.dangerousgary.actor.character .classes-panel .class-cell .class-icon.class-icon-ranger {
+  color: #795548;
+}
+.dangerousgary.actor.character .classes-panel .class-cell .class-icon.class-icon-thief {
+  color: #111;
+}
+.dangerousgary.actor.character .classes-panel .class-cell .class-talents {
+  padding-left: 10px;
 }
 .dangerousgary.actor.character .classes-panel .class-cell .class-talents .talent {
   display: flex;
@@ -1455,6 +1483,8 @@
 }
 .dangerousgary.actor.character .classes-panel .class-cell .class-talents .talent .talent-controls {
   display: flex;
+  flex: 0 0 40px;
+  justify-content: center;
   gap: 4px;
   font-size: 0.8rem;
 }
