@@ -1,3 +1,7 @@
+# 1.4.5
+
+- Fiches Personnage, Rencontre et d'objet (artefact, équipement, attaque, talent) : le portrait ou l'image de l'en-tête garde ses proportions au lieu d'être écrasé dans le carré
+
 # 1.4.4
 
 - Artefacts : un artefact peut être une arme (formule de dégâts et dommages critiques, dé dans sa ligne de l'onglet Équipement, glissable dans la barre de macros) ; une capacité peut infliger des dégâts (formule par capacité, dé à côté de la main quand elle est débloquée)

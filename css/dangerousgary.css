@@ -149,6 +149,7 @@
   width: 80px;
   height: 80px;
   flex: 0 0 80px;
+  object-fit: contain;
   border: 2px solid var(--dg-text-red);
 }
 .dangerousgary.actor.character .character-header .character-details {
@@ -594,6 +595,7 @@
   width: 100%;
 }
 .dangerousgary.actor.encounter .encounter-stats {
+  object-fit: contain;
   display: flex;
   gap: 15px;
   align-items: center;
@@ -801,6 +803,7 @@
   background: var(--dg-box-bg) url("/systems/dangerousgary/assets/fond_gris.webp") center / cover no-repeat;
   border: 1px solid var(--dg-border-color);
   padding: 10px 15px;
+  object-fit: contain;
   box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.6);
   border-radius: 5px;
 }
@@ -934,6 +937,7 @@
   background: var(--dg-box-bg) url("/systems/dangerousgary/assets/fond_gris.webp") center / cover no-repeat;
   border: 1px solid var(--dg-border-color);
   padding: 10px 15px;
+  object-fit: contain;
   box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.6);
   border-radius: 5px;
 }
@@ -1092,6 +1096,7 @@
   background: var(--dg-box-bg) url("/systems/dangerousgary/assets/fond_gris.webp") center / cover no-repeat;
   border: 1px solid var(--dg-border-color);
   padding: 10px 15px;
+  object-fit: contain;
   box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.6);
   border-radius: 5px;
 }
@@ -1199,6 +1204,7 @@
   background: var(--dg-box-bg) url("/systems/dangerousgary/assets/fond_gris.webp") center / cover no-repeat;
   border: 1px solid var(--dg-border-color);
   padding: 10px 15px;
+  object-fit: contain;
   box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.6);
   border-radius: 5px;
 }
