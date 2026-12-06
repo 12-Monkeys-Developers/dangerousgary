@@ -108,3 +108,9 @@ Hooks.on("preCreateMacro", secretMacroAllowed)
 // Pastille « Dans un Donjon » en haut à droite du token
 registerDungeonBadge()
 Hooks.on("preUpdateMacro", secretMacroAllowed)
+
+// Réglage « Classes et Talents » désactivé : les passages du guide marqués dg-classes-only sont masqués aux joueurs
+// (le réglage demande un rechargement, la classe du body est donc posée une fois pour toutes)
+Hooks.once("ready", () => {
+  if (!game.user.isGM && !game.settings.get("dangerousgary", "enableClasses")) document.body.classList.add("dg-classes-off")
+})

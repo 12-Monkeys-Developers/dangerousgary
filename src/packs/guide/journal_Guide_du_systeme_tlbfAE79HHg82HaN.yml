@@ -189,7 +189,7 @@ pages:
             <li>les boutons pour modifier ou supprimer un objet, et la zone <strong>Divers</strong> de l'équipement.</li>
           </ul>
           <p>
-            Les objets (équipements, artefacts, talents) ne se déposent sur la fiche qu'en mode Écriture. Le nom du personnage, comme celui d'une
+            Les objets (équipements<span class="dg-classes-only">, artefacts, talents</span>) ne se déposent sur la fiche qu'en mode Écriture. Le nom du personnage, comme celui d'une
             Rencontre ou d'un objet, n'est modifiable qu'en mode Écriture. Il en va de même pour l'image d'un objet (équipement, attaque, talent, artefact) : en mode
             Lecture, un clic sur l'image l'ouvre en grand.
           </p>
@@ -213,8 +213,8 @@ pages:
           <h3>Les onglets</h3>
           <ul>
             <li><strong>Biographie</strong> : un texte libre.</li>
-            <li><strong>Équipement</strong> (ouvert par défaut) : les objets, les armures, les armes et, si les classes sont actives, les artefacts.</li>
-            <li><strong>Classes et Talents</strong> : les classes, les talents et l'Osmose (voir @UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.mdWehQH6tzWz2xyA]{Classes, talents et artefacts}). Visible des joueurs seulement si le réglage est actif.</li>
+            <li><strong>Équipement</strong> (ouvert par défaut) : les objets, les armures, les armes<span class="dg-classes-only"> et, si les classes sont actives, les artefacts</span>.</li>
+            <li class="dg-classes-only"><strong>Classes et Talents</strong> : les classes, les talents et l'Osmose (voir @UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.mdWehQH6tzWz2xyA]{Classes, talents et artefacts}). Visible des joueurs seulement si le réglage est actif.</li>
           </ul>
 
           <h2>Les repos</h2>
@@ -727,8 +727,8 @@ pages:
             </div>
           </div>
 
-          <h3>Les talents</h3>
-          <div class="guide-row">
+          <h3 class="dg-classes-only">Les talents</h3>
+          <div class="guide-row dg-classes-only">
             <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/carte-talent-echec.webp" alt="Échec d'un talent" /></div>
             <div>
               <p>
@@ -956,7 +956,7 @@ pages:
               <td>Icône de repos (en-tête de la fiche)</td>
               <td colspan="2">Applique ce repos (Pause, Repos, Repos sécurisé ou médicalisé)</td>
             </tr>
-            <tr>
+            <tr class="dg-classes-only">
               <td>Talent (onglet Classes et Talents)</td>
               <td colspan="2">Sauvegarde de classe du talent, avec perte de points de vie en cas d'échec</td>
             </tr>

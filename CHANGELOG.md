@@ -1,6 +1,6 @@
-# 1.4.5
+# 1.5.0
 
-- Guide : le compendium du guide complet, réservé au MJ, s'appelle désormais « Guide du système (MJ) » ; un nouveau compendium « Guide du système », ouvert à tous en lecture, ne garde que les pages utiles aux joueurs (le Personnage, Classes, talents et artefacts, Jets et messages, Combat et macros), sans les passages destinés au MJ ; la page des classes n'y est visible des joueurs que si le réglage « Classes et Talents » est actif
+- Guide : le compendium du guide complet, réservé au MJ, s'appelle désormais « Guide du système (MJ) » ; un nouveau compendium « Guide du système », ouvert à tous en lecture, ne garde que les pages utiles aux joueurs (le Personnage, Classes, talents et artefacts, Jets et messages, Combat et macros), sans les passages destinés au MJ ; la page des classes n'y est visible des joueurs que si le réglage « Classes et Talents » est actif, comme les passages des autres pages qui parlent des classes, des talents et des artefacts
 - Repos : la pause et les repos demandent une confirmation dans une fenêtre, depuis la fiche comme depuis une macro
 - Tchat : la carte d'une sauvegarde de classe affiche « Sauvegarde de classe » sur une ligne et la caractéristique avec sa valeur sur la suivante ; le résultat du jet ne se coupe plus sur deux lignes
 - Technique : l'utilisation d'une capacité d'artefact devient une méthode publique de l'acteur, actor.useArtefactCapacity(itemId, capacityKey), utilisée par la fiche de personnage et utilisable par les modules (HUD…)
@@ -25,7 +25,7 @@
 - Onglet Équipement : un équipement ou un artefact ne se dépose qu'en mode édition ; en mode édition, les boutons Équiper et dégâts laissent la place à Éditer et Supprimer ; la suppression demande une confirmation (fenêtre standard de Foundry)
 - Suppression d'un talent ou d'un équipement : le MJ supprime sans confirmation par Maj+Clic, rappelé dans l'infobulle du bouton
 - Classe et talents : en mode édition, un talent n'affiche plus que ses boutons Éditer et Supprimer, avec une infobulle chacun ; la suppression d'un talent demande une confirmation (fenêtre standard de Foundry)
-- Talents spéciaux (*) : la règle (utilisable hors de son tour ou en plus d'une autre action, un seul par round) est rappelée en infobulle sur la case Spécial de la fiche Talent et en tête de l'infobulle d'un talent spécial dans l'onglet Classe et talents
+- Talents spéciaux (\*) : la règle (utilisable hors de son tour ou en plus d'une autre action, un seul par round) est rappelée en infobulle sur la case Spécial de la fiche Talent et en tête de l'infobulle d'un talent spécial dans l'onglet Classe et talents
 - Classe et talents : un talent de niveau X ne peut être déposé que si le personnage a déjà un talent de chaque niveau inférieur dans la même classe ; sinon un avertissement s'affiche
 - Classe et talents : le niveau d'une classe n'est plus modifiable à la main ; il est seulement affiché et suit le nombre de talents de la classe déposés sur la fiche
 - Assassin : nouveau compendium « Talents (MJ) », réservé au MJ, avec un dossier Assassin et les 9 talents de la classe (livre de base p. 102-103). Sur la fiche, le bloc Assassin disparaît : la classe s'affiche en dixième position de l'onglet Classe et talents, pour le MJ seul et seulement si un talent d'Assassin a été déposé, sous la forme « Assassin (X) » avec X la valeur de sa sauvegarde (moyenne inférieure des maxima de FOR, DEX et VOL, rappelée en infobulle) ; le niveau suit le nombre de talents déposés
