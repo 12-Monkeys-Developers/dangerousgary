@@ -1,3 +1,7 @@
+# 1.5.1
+
+- Statistiques : comptage anonyme des mondes actifs. Au chargement du monde par le MJ, le système envoie une clé aléatoire propre au monde et les versions de Foundry et du système, rien d'autre
+
 # 1.5.0
 
 - Guide : le compendium du guide complet, réservé au MJ, s'appelle désormais « Guide du système (MJ) » ; un nouveau compendium « Guide du système », ouvert à tous en lecture, ne garde que les pages utiles aux joueurs (le Personnage, Classes, talents et artefacts, Jets et messages, Combat et macros), sans les passages destinés au MJ ; la page des classes n'y est visible des joueurs que si le réglage « Classes et Talents » est actif, comme les passages des autres pages qui parlent des classes, des talents et des artefacts

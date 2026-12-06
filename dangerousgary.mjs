@@ -95,6 +95,14 @@ Hooks.once('init', async function () {
     },
   })
 
+  // Clé aléatoire du monde pour le comptage anonyme des mondes actifs, tirée au premier lancement
+  game.settings.register("dangerousgary", "worldKey", {
+    scope: "world",
+    config: false,
+    type: String,
+    default: "",
+  })
+
 })
 
 Hooks.on("hotbarDrop", (bar, data, slot) => {
@@ -113,4 +121,36 @@ Hooks.on("preUpdateMacro", secretMacroAllowed)
 // (le réglage demande un rechargement, la classe du body est donc posée une fois pour toutes)
 Hooks.once("ready", () => {
   if (!game.user.isGM && !game.settings.get("dangerousgary", "enableClasses")) document.body.classList.add("dg-classes-off")
+})
+
+/**
+ * Comptage anonyme des mondes actifs : une clé tirée au hasard pour le monde, et les versions de Foundry et du système.
+ * Lancé sans être attendu : un serveur lent ou injoignable ne retarde pas le chargement.
+ */
+async function registerWorldCount() {
+  if (!game.user.isActiveGM) return
+  try {
+    let worldKey = game.settings.get("dangerousgary", "worldKey")
+    if (!worldKey) {
+      worldKey = foundry.utils.randomID(32)
+      await game.settings.set("dangerousgary", "worldKey", worldKey)
+    }
+    await fetch("https://worlds.qawstats.info/worlds-counter", {
+      method: "POST",
+      headers: { "Content-Type": "application/json; charset=utf-8" },
+      body: JSON.stringify({
+        register_key: "dangerousgary",
+        world_key: worldKey,
+        foundry_version: `${game.release.generation}.${game.release.build}`,
+        system_name: game.system.id,
+        system_version: game.system.version,
+      }),
+    })
+  } catch (error) {
+    console.warn("Dangerous Gary | Échec du comptage anonyme du monde", error)
+  }
+}
+
+Hooks.once("ready", () => {
+  registerWorldCount()
 })
