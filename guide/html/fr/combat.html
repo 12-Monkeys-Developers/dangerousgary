@@ -14,16 +14,16 @@
         </li>
         <li>
           Le poing <i class="fas fa-fist-raised"></i> marque un combattant comme <strong>ayant joué</strong> : il descend en bas de la liste et s'estompe. Un joueur
-          peut marquer ses personnages, sans pouvoir revenir en arrière. Le MJ peut cliquer sur tous les poings, et un second clic de sa part annule la marque.
+          peut marquer ses personnages, sans pouvoir revenir en arrière.<!--mj--> Le MJ peut cliquer sur tous les poings, et un second clic de sa part annule la marque.<!--/mj-->
         </li>
-        <li>Le MJ peut <strong>faire glisser</strong> un combattant sur un autre pour changer l'ordre du round en cours.</li>
+        <!--mj--><li>Le MJ peut <strong>faire glisser</strong> un combattant sur un autre pour changer l'ordre du round en cours.</li><!--/mj-->
         <li>
-          Il n'y a pas de boutons de tour précédent ou suivant. Un <strong>clic</strong> sur un combattant sélectionne son token et centre la vue sur lui ; pour le
-          MJ, il devient aussi le combattant actif du suivi.
+          Il n'y a pas de boutons de tour précédent ou suivant. Un <strong>clic</strong> sur un combattant sélectionne son token et centre la vue sur lui<!--mj--> ; pour le
+          MJ, il devient aussi le combattant actif du suivi<!--/mj-->.
         </li>
         <li>
           Le bouton <strong>Round suivant</strong> <i class="fa-solid fa-forward-step"></i> reste grisé tant que tous les combattants (hors vaincus) n'ont pas
-          joué. Si le MJ annule la marque d'un combattant, il se grise de nouveau.
+          joué.<!--mj--> Si le MJ annule la marque d'un combattant, il se grise de nouveau.<!--/mj-->
         </li>
         <li>
           Au <strong>round suivant</strong>, toutes les marques « a joué » sont effacées et l'ordre est recalculé : les Personnages selon leur Dextérité actuelle, les
@@ -36,22 +36,23 @@
   <h2>Les effets continus</h2>
   <p>
     Certains effets durent : une mâchoire verrouillée qui inflige des dégâts à chaque round, un drain de Force ou d'expérience, des flammes. Ils sont posés sur le
-    token par un effet spécial d'attaque dont la case <strong>chaque round</strong> est cochée (voir @@page:rencontre@@). Une icône les signale sur le token, et la
+    token par <!--mj-->un effet spécial d'attaque dont la case <strong>chaque round</strong> est cochée (voir @@page:rencontre@@)<!--/mj--><!--joueurs-->certaines attaques de Monstre<!--/joueurs-->. Une icône les signale sur le token, et la
     fiche du Personnage ou de la Rencontre les liste sous son en-tête.
   </p>
   <p>
     À chaque <strong>Round suivant</strong>, le système publie une carte « Round N : effets continus » qui liste, pour chaque combattant non vaincu, ses effets
-    continus et la <strong>régénération</strong> des Rencontres blessées. Le MJ y dispose de deux boutons par ligne :
+    continus<!--mj--> et la <strong>régénération</strong> des Rencontres blessées. Le MJ y dispose de deux boutons par ligne :<!--/mj--><!--joueurs-->. Pour chaque ligne,
+    le MJ applique l'effet (dégâts avec armure déduite, perte de caractéristique ou d'XP) ou y met fin.<!--/joueurs-->
   </p>
-  <ul>
+  <!--mj--><ul>
     <li><strong>Appliquer</strong> : lance la formule et applique le résultat (dégâts avec armure déduite, perte de caractéristique ou d'XP, PV regagnés) ;</li>
     <li>
       <strong>Mettre fin à l'effet</strong> : retire l'effet continu de l'acteur, qui ne sera plus proposé. Le MJ peut aussi y mettre fin à tout moment depuis la
       fiche, avec l'icône <i class="fas fa-ban"></i>.
     </li>
-  </ul>
+  </ul><!--/mj-->
   <p class="guide-astuce">
-    Les joueurs voient sur la carte les lignes de leurs personnages, pas celles des Rencontres. Rien n'est appliqué sans le clic du MJ : un personnage libéré entre
+    <!--mj-->Les joueurs voient<!--/mj--><!--joueurs-->Vous voyez<!--/joueurs--> sur la carte les lignes <!--mj-->de leurs<!--/mj--><!--joueurs-->de vos<!--/joueurs--> personnages, pas celles des Rencontres. Rien n'est appliqué sans le clic du MJ : un personnage libéré entre
     deux rounds n'encaisse pas de dégâts par erreur.
   </p>
 
@@ -74,11 +75,11 @@
       <td>Jet de dégâts</td>
       <td>Options de dégâts (contrainte, exaltée)</td>
     </tr>
-    <tr>
+    <!--mj--><tr>
       <td>Attaque d'une Rencontre (ligne avec des dégâts)</td>
       <td>Jet de dégâts</td>
       <td>Options de dégâts (contrainte, exaltée)</td>
-    </tr>
+    </tr><!--/mj-->
     <tr>
       <td>Icône de repos (en-tête de la fiche)</td>
       <td colspan="2">Applique ce repos (Pause, Repos, Repos sécurisé ou médicalisé)</td>
@@ -92,8 +93,8 @@
     La macro porte le nom de l'élément suivi de celui du personnage, par exemple « Pistolet (Brenda) ». Si une macro de ce nom existe déjà, elle est réutilisée au lieu
     d'être dupliquée.
   </p>
-  <p>
+  <!--mj--><p>
     La macro d'une attaque de Rencontre sert à tous les tokens de ce Monstre : elle lance les dégâts pour le token <strong>sélectionné</strong> de cette Rencontre,
     et à défaut pour la Rencontre d'où elle a été glissée. Comme tout jet de dégâts, elle les applique aux tokens ciblés.
-  </p>
+  </p><!--/mj-->
 </div>

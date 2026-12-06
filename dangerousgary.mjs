@@ -66,6 +66,9 @@ Hooks.once('init', async function () {
   CONFIG.Combat.documentClass = documents.DangerousGaryCombat
   CONFIG.Combatant.documentClass = documents.DangerousGaryCombatant
 
+  // Guide des joueurs : la page des classes suit le réglage « Classes et Talents »
+  CONFIG.JournalEntryPage.documentClass = documents.DangerousGaryJournalEntryPage
+
   // Settings
   game.settings.register("dangerousgary", "enableClasses", {
     name: "DANGEROUSGARY.Settings.enableClasses.name",

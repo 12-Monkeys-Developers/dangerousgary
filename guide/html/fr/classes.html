@@ -2,7 +2,7 @@
   <h2>Classes et Talents</h2>
   <div class="guide-image"><img src="@@img:fiche-personnage-classes@@" alt="Onglet Classes et Talents" /></div>
   <p>
-    L'onglet <strong>Classes et Talents</strong> n'apparaît aux joueurs que si le réglage <strong>Classes et Talents</strong> est actif (voir @@page:options@@). Il présente
+    L'onglet <strong>Classes et Talents</strong> n'apparaît aux joueurs que si <!--mj-->le réglage <strong>Classes et Talents</strong> est actif (voir @@page:options@@)<!--/mj--><!--joueurs-->le MJ a activé le réglage <strong>Classes et Talents</strong> ; cette page aussi<!--/joueurs-->. Il présente
     les neuf classes, chacune avec son niveau (0 à 9) et ses talents, triés par niveau. En mode Lecture, seules les classes où le personnage a des niveaux sont
     affichées ; en mode Écriture, les neuf classes le sont, pour pouvoir y déposer des talents. Chaque classe est liée à une caractéristique, indiquée entre
     parenthèses :
@@ -63,7 +63,7 @@
   </p>
   <p>
     En mode Écriture, le dé laisse la place aux boutons <i class="fas fa-edit"></i> <strong>Éditer</strong> et <i class="fas fa-trash"></i>
-    <strong>Supprimer</strong> du talent ; la suppression demande une confirmation, que le MJ peut éviter par <kbd>Maj</kbd>+clic.
+    <strong>Supprimer</strong> du talent ; la suppression demande une confirmation<!--mj-->, que le MJ peut éviter par <kbd>Maj</kbd>+clic<!--/mj-->.
   </p>
   <p>Faites glisser un talent dans la barre de macros pour créer un raccourci de sa sauvegarde de classe (voir @@page:combat@@).</p>
 
@@ -79,7 +79,7 @@
     Disparition.
   </p>
   <p>
-    La case <strong>Donjon</strong> <i class="fas fa-dungeon"></i>, à droite de la jauge, indique que le personnage est dans un Donjon. Elle se coche dans les deux
+    La case <i class="fas fa-dungeon"></i> <strong>Dans un Donjon</strong>, à droite de la jauge, indique que le personnage est dans un Donjon. Elle se coche dans les deux
     modes, à l'entrée et à la sortie du Donjon ; une pastille « Dans un Donjon » s'affiche alors dans l'en-tête de la fiche, et une pastille
     violette <i class="fas fa-dungeon"></i> en haut à droite du token, visible de tous.
     Elle conditionne deux règles :
@@ -104,10 +104,10 @@
     <div>
       <p>
         Un artefact a jusqu'à trois <strong>classes nécessaires</strong> et jusqu'à trois <strong>capacités</strong>, chacune avec un <strong>niveau requis</strong>
-        et une description. Le total des capacités et des classes ne peut pas dépasser quatre : la fiche grise les cases de classe et retire le bouton
-        <strong>Ajouter une capacité</strong> quand cette limite est atteinte.
+        et une description.<!--mj--> Le total des capacités et des classes ne peut pas dépasser quatre : la fiche grise les cases de classe et retire le bouton
+        <strong>Ajouter une capacité</strong> quand cette limite est atteinte.<!--/mj-->
       </p>
-      <p>En mode Écriture, la corbeille d'une capacité la retire.</p>
+      <!--mj--><p>En mode Écriture, la corbeille d'une capacité la retire.</p><!--/mj-->
     </div>
   </div>
   <h3>Les artefacts qui infligent des dégâts</h3>
@@ -123,19 +123,19 @@
       débloquée, un dé apparaît dans la ligne de l'artefact, à côté de celui de l'arme, avec le niveau de la capacité en exposant ; l'infobulle indique
       « Capacité de niveau X » et la formule.
     </li>
-    <li>
+    <!--mj--><li>
       Les formules acceptent les caractéristiques du porteur : <code>@for</code>, <code>@dex</code>, <code>@vol</code> (valeurs actuelles) et
       <code>@formax</code>, <code>@dexmax</code>, <code>@volmax</code> (maxima). Exemple : <code>ceil(@vol/2)</code> pour « la moitié de la Volonté, arrondie au
       supérieur ».
-    </li>
+    </li><!--/mj-->
   </ul>
   <p>Ces jets passent par le jet de dégâts habituel : ciblage, armure, défenses de la cible et carte du tchat (voir @@page:jets@@).</p>
 
   <h3>Les artefacts sur la fiche de personnage</h3>
   <div class="guide-image"><img src="@@img:inventaire-artefact@@" alt="Artefact dans l'onglet Équipement" /></div>
   <p>
-    Les artefacts s'affichent dans l'onglet <strong>Équipement</strong>, sous les objets, avec leurs classes. Ils n'apparaissent que si les classes sont actives (le MJ
-    les voit toujours). Le survol du nom affiche la description de l'artefact, puis ses capacités avec leur niveau requis. Dépliez un artefact pour voir ses
+    Les artefacts s'affichent dans l'onglet <strong>Équipement</strong>, sous les objets, avec leurs classes. Ils n'apparaissent que si les classes sont actives<!--mj--> (le MJ
+    les voit toujours)<!--/mj-->. Le survol du nom affiche la description de l'artefact, puis ses capacités avec leur niveau requis. Dépliez un artefact pour voir ses
     capacités :
   </p>
   <ul>
@@ -145,7 +145,7 @@
     </li>
     <li>
       sinon, elle est <strong>masquée</strong> au joueur. Avec le réglage <strong>Dévoiler les capacités des artefacts</strong>, elle s'affiche verrouillée
-      <i class="fas fa-lock"></i>. Le MJ voit toujours toutes les capacités ;
+      <i class="fas fa-lock"></i>.<!--mj--> Le MJ voit toujours toutes les capacités<!--/mj--> ;
     </li>
     <li>
       sans ce réglage, un joueur ne voit parmi les classes nécessaires que celles où son personnage atteint le niveau requis par au moins une capacité ; l'infobulle

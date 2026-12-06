@@ -1,0 +1,663 @@
+_id: GuideJoueursDG01
+name: Guide du système
+pages:
+  - _id: AjSC5t5kjsmsNFZq
+    name: Le Personnage
+    type: text
+    title:
+      show: false
+      level: 1
+    image: {}
+    text:
+      format: 1
+      content: |-
+        <div class="dg-guide">
+          <h2>Le Personnage</h2>
+          <div class="guide-image"><img src="systems/dangerousgary/assets/guide/fiche-personnage.webp" alt="Fiche de personnage en mode Lecture" /></div>
+
+          <h3>Mode Lecture et mode Écriture</h3>
+          <p>
+            Toutes les fiches s'ouvrent en mode <strong>Lecture</strong> : on joue (jets, équipement, repos) sans risquer de modifier une valeur de référence par erreur.
+            L'interrupteur en haut à gauche de la barre de titre passe la fiche en mode <strong>Écriture</strong>.
+          </p>
+          <div class="guide-image"><img src="systems/dangerousgary/assets/guide/fiche-personnage-edition.webp" alt="Fiche de personnage en mode Écriture" /></div>
+          <p>
+            Le nom et le portrait ne se modifient qu'en mode Écriture, où un clic sur le portrait ouvre le sélecteur d'image. En mode Lecture, le même clic ouvre le
+            portrait en grand, dans la fenêtre d'image de Foundry.
+          </p>
+          <p>En mode Lecture, restent modifiables :</p>
+          <ul>
+            <li>la description courte sous le nom ;</li>
+            <li>les valeurs <strong>actuelles</strong> des caractéristiques et des points de vie, qui bougent sans cesse en jeu ;</li>
+            <li>les points d'équipement et l'état équipé des objets.</li>
+          </ul>
+          <p>Le mode Écriture débloque en plus :</p>
+          <ul>
+            <li>les <strong>maximums</strong> des caractéristiques et des points de vie, les points d'expérience ;</li>
+            <li>les trois <strong>spécialités</strong> et l'<strong>atout</strong> (nom et description) ;</li>
+            <li>les boutons pour modifier ou supprimer un objet, et la zone <strong>Divers</strong> de l'équipement.</li>
+          </ul>
+          <p>
+            Les objets (équipements, artefacts, talents) ne se déposent sur la fiche qu'en mode Écriture. Le nom du personnage, comme celui d'un objet, n'est modifiable qu'en mode Écriture. Il en va de même pour l'image d'un objet (équipement, attaque, talent, artefact) : en mode
+            Lecture, un clic sur l'image l'ouvre en grand.
+          </p>
+
+          <h3>Caractéristiques, points de vie et expérience</h3>
+          <ul>
+            <li>
+              <strong>Force</strong>, <strong>Dextérité</strong> et <strong>Volonté</strong> ont une valeur actuelle et un maximum. Cliquez sur le nom d'une caractéristique pour
+              faire une sauvegarde, <kbd>Maj</kbd>+clic pour une sauvegarde de classe (voir @UUID[Compendium.dangerousgary.guide-joueurs.JournalEntry.GuideJoueursDG01.JournalEntryPage.H6d2D2QVYtF1Kwbx]{Jets et messages}).
+            </li>
+            <li>Les <strong>points de vie</strong> ont eux aussi une valeur actuelle et un maximum.</li>
+            <li>Les <strong>points d'expérience</strong> se modifient en mode Écriture.</li>
+          </ul>
+          <p>Faites glisser le nom d'une caractéristique dans la barre de macros pour créer un raccourci de sauvegarde (voir @UUID[Compendium.dangerousgary.guide-joueurs.JournalEntry.GuideJoueursDG01.JournalEntryPage.EDrxwaqLnf5XCESY]{Combat et macros}).</p>
+
+          <h3>Spécialités et atout</h3>
+          <p>
+            La colonne de gauche contient trois emplacements de <strong>spécialité</strong>. À droite, l'<strong>atout</strong> a un nom et une description en texte riche.
+          </p>
+
+          <h3>Les onglets</h3>
+          <ul>
+            <li><strong>Biographie</strong> : un texte libre.</li>
+            <li><strong>Équipement</strong> (ouvert par défaut) : les objets, les armures, les armes et, si les classes sont actives, les artefacts.</li>
+            <li><strong>Classes et Talents</strong> : les classes, les talents et l'Osmose (voir @UUID[Compendium.dangerousgary.guide-joueurs.JournalEntry.GuideJoueursDG01.JournalEntryPage.mdWehQH6tzWz2xyA]{Classes, talents et artefacts}). Visible des joueurs seulement si le réglage est actif.</li>
+          </ul>
+
+          <h2>Les repos</h2>
+          <div class="guide-row">
+            <div>
+              <p>
+                Les repos sont les quatre icônes de l'en-tête de la fiche, sous le nom : <i class="fa-solid fa-mug-hot"></i> Pause,
+                <i class="fa-solid fa-bed"></i> Repos, <i class="fa-solid fa-house-lock"></i> Repos sécurisé et <i class="fa-solid fa-kit-medical"></i> Repos médicalisé.
+                Un clic applique le repos ; le survol en rappelle l'effet :
+              </p>
+              <table class="guide-table">
+                <tr>
+                  <th>Repos</th>
+                  <th>Effet</th>
+                </tr>
+                <tr>
+                  <td><strong>Pause</strong></td>
+                  <td>Points de vie au maximum.</td>
+                </tr>
+                <tr>
+                  <td><strong>Repos</strong></td>
+                  <td>Points de vie au maximum, +1 en Force, Dextérité et Volonté.</td>
+                </tr>
+                <tr>
+                  <td><strong>Repos sécurisé</strong></td>
+                  <td>Points de vie au maximum, +2 dans chaque caractéristique.</td>
+                </tr>
+                <tr>
+                  <td><strong>Repos médicalisé</strong></td>
+                  <td>Points de vie au maximum, +3 dans chaque caractéristique.</td>
+                </tr>
+              </table>
+              <p>
+                Une caractéristique ne dépasse jamais son maximum. Le repos demande une confirmation, puis s'applique et le tchat l'annonce, avec les PV et les caractéristiques avant et
+                après (par exemple « PV 3 → 10 »). Une caractéristique qui remonte au-dessus de 0 perd l'état posé quand elle y était tombée (Mort, Paralysé, Inconscient).
+                Chaque icône peut être glissée dans la barre de macros.
+              </p>
+            </div>
+          </div>
+
+          <h2>L'équipement</h2>
+          <p>
+            En haut de l'onglet, le compteur de <strong>points d'équipement</strong> se modifie librement. En dessous, la liste des objets : un clic sur une ligne déplie sa
+            description, qui apparaît aussi en infobulle au survol du nom. Chaque ligne indique :
+          </p>
+          <ul>
+            <li><strong>Encombrant</strong> pour un objet encombrant ;</li>
+            <li>la <strong>protection</strong> d'une armure ;</li>
+            <li>la formule de <strong>dégâts</strong> d'une arme, suivie de l'icône <i class="fas fa-burst"></i> si l'arme inflige des dommages critiques.</li>
+          </ul>
+          <p>
+            Un objet qui a sa propre image (et non l'image par défaut) l'affiche en petite icône devant son nom (pour un artefact, elle remplace la gemme) ; un clic
+            sur l'icône, ou sur la gemme d'un artefact, ouvre la fiche de l'objet.
+            En mode Lecture, le bouclier <i class="fa-regular fa-shield"></i> <strong>équipe</strong> ou déséquipe l'objet. Une arme n'affiche son dé
+            <i class="fas fa-dice-d20"></i> de dégâts que lorsqu'elle est équipée. En mode Écriture, ces boutons laissent la place à Éditer et Supprimer ; la suppression
+            demande une confirmation. Une arme peut aussi être glissée dans la barre de macros (voir @UUID[Compendium.dangerousgary.guide-joueurs.JournalEntry.GuideJoueursDG01.JournalEntryPage.EDrxwaqLnf5XCESY]{Combat et macros}).
+          </p>
+          <p>Sous la liste, la zone <strong>Divers</strong> accueille en texte libre le petit matériel qui ne mérite pas un objet.</p>
+
+          <h3>La fiche d'équipement</h3>
+          <div class="guide-row">
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/fiche-arme.webp" alt="Fiche d'une arme" /></div>
+            <div>
+              <p>
+                Un équipement est un objet, une <strong>armure</strong> ou une <strong>arme</strong>. On peut le marquer comme <strong>encombrant</strong> ou
+                <strong>équipé</strong>. Une armure a une valeur de <strong>protection</strong>. Une arme a une <strong>catégorie</strong>, une formule de
+                <strong>dégâts</strong> et une case <strong>Dommages critiques</strong>.
+              </p>
+              <p>Choisir une catégorie remplit les dégâts et les dommages critiques avec les valeurs du livre, modifiables ensuite :</p>
+              <table class="guide-table">
+                <tr>
+                  <th>Catégorie</th>
+                  <th>Dégâts</th>
+                  <th>Critiques</th>
+                </tr>
+                <tr>
+                  <td>Corps à corps</td>
+                  <td>1d4</td>
+                  <td>non</td>
+                </tr>
+                <tr>
+                  <td>Armes de mêlée</td>
+                  <td>1d6</td>
+                  <td>non</td>
+                </tr>
+                <tr>
+                  <td>Armes à distance</td>
+                  <td>1d8</td>
+                  <td>non</td>
+                </tr>
+                <tr>
+                  <td>Grandes armes de mêlée</td>
+                  <td>1d8</td>
+                  <td>non</td>
+                </tr>
+                <tr>
+                  <td>Armes de poing</td>
+                  <td>1d8</td>
+                  <td>oui</td>
+                </tr>
+                <tr>
+                  <td>Fusils</td>
+                  <td>1d10</td>
+                  <td>oui</td>
+                </tr>
+                <tr>
+                  <td>Armes de guerre</td>
+                  <td>1d12</td>
+                  <td>oui</td>
+                </tr>
+              </table>
+              <p>La catégorie <strong>Autres</strong> ne change rien : saisissez la formule à la main.</p>
+            </div>
+          </div>
+          <p class="guide-astuce">
+            La protection des armures <strong>équipées</strong> est déduite des dégâts quand le token du donjexeur est ciblé (voir @UUID[Compendium.dangerousgary.guide-joueurs.JournalEntry.GuideJoueursDG01.JournalEntryPage.H6d2D2QVYtF1Kwbx]{Jets et messages}). Sans cible, retirez-la à
+            la main des dégâts subis.
+          </p>
+        </div>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    sort: 100000
+    ownership:
+      default: -1
+    flags: {}
+    _key: '!journal.pages!GuideJoueursDG01.AjSC5t5kjsmsNFZq'
+  - _id: mdWehQH6tzWz2xyA
+    name: Classes, talents et artefacts
+    type: text
+    title:
+      show: false
+      level: 1
+    image: {}
+    text:
+      format: 1
+      content: |-
+        <div class="dg-guide">
+          <h2>Classes et Talents</h2>
+          <div class="guide-image"><img src="systems/dangerousgary/assets/guide/fiche-personnage-classes.webp" alt="Onglet Classes et Talents" /></div>
+          <p>
+            L'onglet <strong>Classes et Talents</strong> n'apparaît aux joueurs que si le MJ a activé le réglage <strong>Classes et Talents</strong> ; cette page aussi. Il présente
+            les neuf classes, chacune avec son niveau (0 à 9) et ses talents, triés par niveau. En mode Lecture, seules les classes où le personnage a des niveaux sont
+            affichées ; en mode Écriture, les neuf classes le sont, pour pouvoir y déposer des talents. Chaque classe est liée à une caractéristique, indiquée entre
+            parenthèses :
+          </p>
+          <table class="guide-table">
+            <tr>
+              <th>Force</th>
+              <th>Dextérité</th>
+              <th>Volonté</th>
+            </tr>
+            <tr>
+              <td>Clerc, Guerrier, Paladin</td>
+              <td>Druide, Moine, Voleur</td>
+              <td>Barde, Magicien, Rôdeur</td>
+            </tr>
+          </table>
+          <p>
+            Devant chaque classe, une icône reprend l'objet que tient son représentant dans le livre, de la couleur de sa robe : lyre orange du Barde (une guitare, faute
+            de lyre dans les icônes), croix rose du Clerc, faucille verte du Druide, épée rouge du Guerrier, livre bleu du Magicien, bâton jaune du Moine, bouclier blanc
+            du Paladin, longue-vue brune du Rôdeur et dague noire du Voleur. Les talents sont listés en retrait sous le nom de leur classe.
+          </p>
+
+          <h3>Ajouter un talent</h3>
+          <div class="guide-row">
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/compendium-talents.webp" alt="Compendium des talents" /></div>
+            <div>
+              <p>
+                Faites glisser un talent du compendium <strong>Talents</strong> (un dossier par classe) sur la fiche, passée en mode <strong>Écriture</strong>. Il se range dans sa classe, et le
+                <strong>niveau de la classe</strong> est recalculé : il devient égal au nombre de talents de cette classe possédés par le personnage. Supprimer un talent
+                recalcule aussi le niveau.
+              </p>
+              <p>
+                Un même talent ne peut pas être ajouté deux fois, et un talent de niveau X n'est accepté que si le personnage possède déjà un talent de chaque niveau
+                de 1 à X-1 dans la même classe : sinon, un avertissement s'affiche. Le niveau de classe n'est pas modifiable à la main : il est seulement affiché,
+                et suit toujours les talents de la classe.
+              </p>
+            </div>
+          </div>
+
+          <h3>La fiche de talent</h3>
+          <div class="guide-row">
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/fiche-talent.webp" alt="Fiche d'un talent" /></div>
+            <div>
+              <p>
+                Un talent a une <strong>classe</strong>, un <strong>niveau</strong> (1 à 9), une case <strong>Spécial</strong> et une description. Sur la fiche de personnage, un
+                talent spécial est suivi d'un astérisque, et son niveau est indiqué entre parenthèses. Un talent spécial peut être utilisé à un autre tour que celui du
+                donjexeur et/ou en plus d'une autre action, mais un seul talent à astérisque par round : cette règle est rappelée en infobulle sur la case Spécial et en tête
+                de l'infobulle du talent. La description apparaît en infobulle au survol du nom.
+              </p>
+            </div>
+          </div>
+
+          <h3>Utiliser un talent</h3>
+          <p>
+            Le dé <i class="fas fa-dice-d20"></i> à côté d'un talent lance la <strong>sauvegarde de classe</strong> : un d20 contre le <strong>maximum</strong> de la
+            caractéristique de la classe. En cas d'échec, le donjexeur perd autant de <strong>points de vie</strong> que le niveau du talent. S'il n'a plus assez de points de
+            vie, le reste est retiré de sa <strong>Force</strong>. La carte du tchat indique la perte (voir @UUID[Compendium.dangerousgary.guide-joueurs.JournalEntry.GuideJoueursDG01.JournalEntryPage.H6d2D2QVYtF1Kwbx]{Jets et messages}).
+          </p>
+          <p>
+            En mode Écriture, le dé laisse la place aux boutons <i class="fas fa-edit"></i> <strong>Éditer</strong> et <i class="fas fa-trash"></i>
+            <strong>Supprimer</strong> du talent ; la suppression demande une confirmation.
+          </p>
+          <p>Faites glisser un talent dans la barre de macros pour créer un raccourci de sa sauvegarde de classe (voir @UUID[Compendium.dangerousgary.guide-joueurs.JournalEntry.GuideJoueursDG01.JournalEntryPage.EDrxwaqLnf5XCESY]{Combat et macros}).</p>
+
+          <h3>L'Osmose</h3>
+          <p>
+            La jauge d'<strong>Osmose</strong>, en haut de l'onglet, compte trois cases. En mode Écriture, cliquez sur une case pour fixer la valeur ; cliquez sur la dernière
+            case remplie pour la vider.
+          </p>
+          <p>
+            Un clic sur le mot <strong>Osmose</strong> lance la <strong>sauvegarde d'Osmose</strong>, dans les deux modes : 1d20, réussie si le résultat dépasse
+            strictement le niveau le plus élevé du donjexeur. Ratée, le donjexeur est osmosé : une case de la jauge est cochée automatiquement et la carte du tchat
+            indique l'Atout d'Osmose de sa classe la plus haute (au choix du joueur en cas d'égalité). Si les trois cases étaient déjà cochées, la carte annonce la
+            Disparition.
+          </p>
+          <p>
+            La case <i class="fas fa-dungeon"></i> <strong>Dans un Donjon</strong>, à droite de la jauge, indique que le personnage est dans un Donjon. Elle se coche dans les deux
+            modes, à l'entrée et à la sortie du Donjon ; une pastille « Dans un Donjon » s'affiche alors dans l'en-tête de la fiche, et une pastille
+            violette <i class="fas fa-dungeon"></i> en haut à droite du token, visible de tous.
+            Elle conditionne deux règles :
+          </p>
+          <ul>
+            <li>
+              un <strong>1</strong> sur n'importe quelle sauvegarde du personnage dans un Donjon impose une sauvegarde d'Osmose : la carte du tchat l'annonce et propose le
+              bouton <strong>Sauvegarde d'Osmose</strong> au joueur du personnage et au MJ. Une fois lancée, la carte affiche « Sauvegarde d'Osmose lancée » pour
+              tout le monde : on ne peut pas la relancer pour le même 1 ;
+            </li>
+            <li>le bonus d'Osmose des talents, décrit ci-dessous, ne s'applique que dans un Donjon.</li>
+          </ul>
+          <p>
+            Dans un Donjon, tant que des cases sont cochées, la sauvegarde de classe d'un <strong>talent</strong> bénéficie d'un bonus de <strong>+3 par case</strong> : la carte l'indique,
+            par exemple « Sauvegarde de classe VOL (12 + 6 Osmose) ». Les sauvegardes de classe lancées hors talent (<kbd>Maj</kbd>+clic sur une caractéristique) n'en
+            bénéficient pas.
+          </p>
+
+          <h2>Les artefacts</h2>
+          <div class="guide-row">
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/fiche-artefact.webp" alt="Fiche d'un artefact" /></div>
+            <div>
+              <p>
+                Un artefact a jusqu'à trois <strong>classes nécessaires</strong> et jusqu'à trois <strong>capacités</strong>, chacune avec un <strong>niveau requis</strong>
+                et une description.
+              </p>
+              
+            </div>
+          </div>
+          <h3>Les artefacts qui infligent des dégâts</h3>
+          <ul>
+            <li>
+              Un artefact qui est aussi une <strong>arme</strong> (une hallebarde, une épée) reçoit dans le cadre <strong>Arme</strong> sa formule de dégâts et, au besoin,
+              les <strong>Dommages critiques</strong>. Sur la fiche de personnage, son dé <i class="fas fa-dice-d20"></i> apparaît dans sa ligne en mode Lecture (l'infobulle
+              indique « Arme de l'artefact » et la formule), pour tout
+              porteur, sans condition de classe ; la ligne peut être glissée dans la barre de macros, comme une arme.
+            </li>
+            <li>
+              Une <strong>capacité</strong> qui inflige des dégâts reçoit sa formule dans le champ <strong>Dégâts</strong>, à côté du niveau requis. Une fois la capacité
+              débloquée, un dé apparaît dans la ligne de l'artefact, à côté de celui de l'arme, avec le niveau de la capacité en exposant ; l'infobulle indique
+              « Capacité de niveau X » et la formule.
+            </li>
+            
+          </ul>
+          <p>Ces jets passent par le jet de dégâts habituel : ciblage, armure, défenses de la cible et carte du tchat (voir @UUID[Compendium.dangerousgary.guide-joueurs.JournalEntry.GuideJoueursDG01.JournalEntryPage.H6d2D2QVYtF1Kwbx]{Jets et messages}).</p>
+
+          <h3>Les artefacts sur la fiche de personnage</h3>
+          <div class="guide-image"><img src="systems/dangerousgary/assets/guide/inventaire-artefact.webp" alt="Artefact dans l'onglet Équipement" /></div>
+          <p>
+            Les artefacts s'affichent dans l'onglet <strong>Équipement</strong>, sous les objets, avec leurs classes. Ils n'apparaissent que si les classes sont actives. Le survol du nom affiche la description de l'artefact, puis ses capacités avec leur niveau requis. Dépliez un artefact pour voir ses
+            capacités :
+          </p>
+          <ul>
+            <li>
+              une capacité est <strong>débloquée</strong> si le personnage a, dans l'une des classes de l'artefact, un niveau au moins égal au niveau requis. La main
+              <i class="fas fa-hand-sparkles"></i> l'utilise ;
+            </li>
+            <li>
+              sinon, elle est <strong>masquée</strong> au joueur. Avec le réglage <strong>Dévoiler les capacités des artefacts</strong>, elle s'affiche verrouillée
+              <i class="fas fa-lock"></i>. ;
+            </li>
+            <li>
+              sans ce réglage, un joueur ne voit parmi les classes nécessaires que celles où son personnage atteint le niveau requis par au moins une capacité ; l'infobulle
+              suit la même règle pour les capacités, et la fiche de l'artefact n'affiche que ces classes et ces capacités ;
+            </li>
+            <li>
+              un artefact dont le personnage ne possède aucune des classes est grisé, et son infobulle l'indique : « Vous ne possédez aucune des classes nécessaires à l'usage
+              de l'artefact ».
+            </li>
+          </ul>
+          <div class="guide-row">
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/carte-artefact.webp" alt="Utilisation d'un artefact dans le tchat" /></div>
+            <div>
+              <p>
+                Utiliser une capacité publie dans le tchat une carte avec l'image et le nom de l'artefact, le niveau de la capacité et sa description. Les effets (dégâts,
+                perte de caractéristique…) restent à appliquer à la main ; un jet écrit dans la description sous la forme <code>[[/r 1d6]]</code> devient un lien cliquable.
+              </p>
+            </div>
+          </div>
+        </div>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    sort: 200000
+    ownership:
+      default: -1
+    flags: {}
+    _key: '!journal.pages!GuideJoueursDG01.mdWehQH6tzWz2xyA'
+  - _id: H6d2D2QVYtF1Kwbx
+    name: Jets et messages
+    type: text
+    title:
+      show: false
+      level: 1
+    image: {}
+    text:
+      format: 1
+      content: |-
+        <div class="dg-guide">
+          <h2>Les sauvegardes</h2>
+          <div class="guide-row">
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/carte-sauvegarde.webp" alt="Sauvegarde réussie" /></div>
+            <div>
+              <p>
+                Un clic sur le nom d'une caractéristique lance <strong>1d20</strong> : la sauvegarde est réussie si le résultat est <strong>inférieur ou égal</strong> à la valeur
+                actuelle de la caractéristique.
+              </p>
+              <ul>
+                <li>Un <strong>1</strong> est toujours une réussite <strong>critique</strong> <i class="fas fa-check-double"></i>.</li>
+                <li>Un <strong>20</strong> est toujours un <strong>fumble</strong> <i class="fas fa-skull-crossbones"></i>, quelle que soit la caractéristique.</li>
+                <li>Sinon, la carte affiche une réussite <i class="fas fa-check"></i> ou un échec <i class="fas fa-times"></i>.</li>
+              </ul>
+              <p>
+                La carte rappelle la caractéristique et la valeur visée, par exemple « Sauvegarde de DEX (12) » ; l'infobulle de ce texte précise s'il s'agit d'une sauvegarde de
+                caractéristique ou de classe.
+              </p>
+            </div>
+          </div>
+          <div class="guide-row">
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/carte-sauvegarde-echec.webp" alt="Fumble sur une sauvegarde" /></div>
+            <div>
+              <h3>La sauvegarde de classe</h3>
+              <p>
+                Sur la fiche de Personnage, <kbd>Maj</kbd>+clic sur une caractéristique lance une <strong>sauvegarde de classe</strong> : le d20 est comparé au
+                <strong>maximum</strong> de la caractéristique, et non à sa valeur actuelle. La carte du tchat l'indique : « Sauvegarde de classe FOR (12) » au lieu de
+                « Sauvegarde de FOR (10) ».
+              </p>
+            </div>
+          </div>
+
+          <h3>Les talents</h3>
+          <div class="guide-row">
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/carte-talent-echec.webp" alt="Échec d'un talent" /></div>
+            <div>
+              <p>
+                Le dé d'un talent lance la sauvegarde de classe de sa classe. La carte affiche le nom du talent. En cas d'échec, le donjexeur perd autant de points de vie que le
+                niveau du talent, le reste étant retiré de sa Force : la carte l'indique (par exemple « -2 PV, -1 FOR ») et la fiche est mise à jour.
+              </p>
+            </div>
+          </div>
+
+          <h2>Les dégâts</h2>
+          <div class="guide-row">
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/carte-degats-critique.webp" alt="Dégâts avec dommages critiques" /></div>
+            <div>
+              <p>
+                Le dé <i class="fas fa-dice-d20"></i> d'une arme équipée ou d'une attaque lance sa formule de dégâts. Le survol du total affiche la formule lancée.
+              </p>
+              <p>
+                Une arme avec <strong>Dommages critiques</strong> lance un dé qui <strong>explose une fois</strong> : si le dé fait son maximum, un second dé est ajouté. L'icône
+                <i class="fas fa-burst"></i> n'apparaît sur la carte que si le dé a réellement explosé.
+              </p>
+            </div>
+          </div>
+
+          <p>
+            Une formule de dégâts peut utiliser les caractéristiques de celui qui lance le jet : <code>@for</code>, <code>@dex</code>, <code>@vol</code> (valeurs actuelles),
+            <code>@formax</code>, <code>@dexmax</code>, <code>@volmax</code> (maxima), par exemple <code>ceil(@vol/2)</code>.
+          </p>
+
+          <h3>Attaques contraintes et exaltées</h3>
+          <div class="guide-row">
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/fenetre-degats.webp" alt="Fenêtre des options de dégâts" /></div>
+            <div>
+              <p><kbd>Maj</kbd>+clic sur le dé de dégâts ouvre la fenêtre <strong>Options de dégâts</strong> :</p>
+              <ul>
+                <li><strong>Normale</strong> : la formule de l'arme ou de l'attaque ;</li>
+                <li><strong>Contrainte (1d4)</strong> : 1d4, quelle que soit l'arme <i class="fas fa-link"></i> ;</li>
+                <li><strong>Exaltée (dégâts max)</strong> : le maximum de chaque dé de la formule <i class="fas fa-crown"></i>.</li>
+              </ul>
+              <p>Une attaque contrainte ou exaltée n'explose jamais.</p>
+            </div>
+          </div>
+          <div class="guide-row">
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/carte-degats-contrainte.webp" alt="Attaque contrainte" /></div>
+            <div class="guide-image guide-image-card"><img src="systems/dangerousgary/assets/guide/carte-degats-exaltee.webp" alt="Attaque exaltée" /></div>
+          </div>
+          <h3>Cibler pour appliquer les dégâts</h3>
+          <p>
+            Sans cible, les dégâts sont seulement affichés : retirez-les à la main des points de vie, après déduction de l'armure. Si un ou plusieurs tokens sont
+            <strong>ciblés</strong> au moment du jet, le système les applique à chaque cible :
+          </p>
+          <ul>
+            <li>
+              l'<strong>armure</strong> de la cible est déduite : celle de la fiche pour une Rencontre, la somme des armures <strong>équipées</strong> pour un Personnage ;
+            </li>
+            <li>
+              les dégâts restants sont retirés des <strong>points de vie</strong>, et ce qui <strong>déborde</strong> est retiré de la <strong>Force</strong> ;
+            </li>
+            <li>
+              quand la Force est entamée, la carte propose le bouton <strong>Sauvegarde de Force</strong> au joueur du personnage. La carte du jet indique
+              « Sauvegarde de FOR contre l'inconscience ». Ratée, le personnage subit un <strong>choc</strong> : l'état <strong>Inconscient</strong> est posé sur lui, et la
+              carte d'origine affiche le résultat (« … subit un choc et est inconscient » ou « … résiste au choc et reste conscient »).
+            </li>
+            <li>
+              une Force tombée à 0 est signalée, et l'état <strong>Mort</strong> est posé : le combattant est marqué vaincu dans le suivi de combat.
+            </li>
+          </ul>
+          <p>
+            La carte du tchat liste les cibles. Pour un <strong>Personnage</strong>, tout le monde voit l'armure, les dégâts subis, les points de vie et la Force perdus. Pour
+            une <strong>Rencontre</strong>, les joueurs ne voient que les dégâts infligés : l'armure, les dégâts réels et l'état de la Rencontre sont réservés au MJ. Un clic
+            sur le portrait d'une cible centre la vue sur son token.
+          </p>
+          <p class="guide-astuce">
+            Les dégâts d'un joueur sur une Rencontre sont appliqués par le MJ connecté. Sans MJ en ligne, la carte indique « Dégâts non appliqués » : le MJ les appliquera plus tard.
+          </p>
+
+          <h2>Les états</h2>
+          <p>
+            Le système remplace la liste d'états de Foundry par la sienne. Un état se pose depuis le <strong>HUD du token</strong> (clic droit sur le token, icône des
+            effets) ; son icône s'affiche sur le token et dans le suivi de combat. Certains états agissent sur les jets :
+          </p>
+          <table class="guide-table">
+            <tr>
+              <th>État</th>
+              <th>Effet sur les jets</th>
+            </tr>
+            <tr>
+              <td><strong>Contraint</strong>, <strong>Étourdi</strong>, <strong>Ralenti</strong>, <strong>Aveugle</strong></td>
+              <td>Les jets de dégâts de l'acteur sont des attaques <strong>contraintes</strong> (1d4).</td>
+            </tr>
+            <tr>
+              <td><strong>Exalté</strong></td>
+              <td>Les jets de dégâts de l'acteur sont des attaques <strong>exaltées</strong> (dégâts max). Avec un état contraignant, les deux se compensent.</td>
+            </tr>
+            <tr>
+              <td><strong>Malchance</strong></td>
+              <td>Les sauvegardes lancent <strong>deux dés</strong> et gardent le pire. La carte l'indique par un chat noir <i class="fas fa-cat"></i>.</td>
+            </tr>
+            <tr>
+              <td><strong>Mort</strong>, <strong>Paralysé</strong>, <strong>Inconscient</strong></td>
+              <td>
+                Posés automatiquement quand une caractéristique tombe à 0 : Force → Mort (combattant vaincu), Dextérité → Paralysé, Volonté → Inconscient. Ils sont retirés
+                quand la caractéristique remonte au-dessus de 0. Inconscient est aussi posé quand une sauvegarde de Force contre le choc est ratée : celui-là reste à retirer
+                à la main depuis le HUD du token, quand le personnage est secouru.
+              </td>
+            </tr>
+            <tr>
+              <td>À terre, Agrippé, En feu, Empoisonné, Invisible</td>
+              <td>Simples marqueurs : aucun effet automatique.</td>
+            </tr>
+          </table>
+          <p class="guide-astuce">
+            <kbd>Maj</kbd>+clic sur le dé de dégâts ouvre toujours la fenêtre d'options : le type imposé par les états y est présélectionné, et vous pouvez en choisir un
+            autre pour ce jet.
+          </p>
+
+          <h2>Les cartes du tchat</h2>
+          <p>
+            Chaque carte affiche le portrait et le nom du personnage ou de la Rencontre qui a lancé le jet. Les jets respectent le mode de diffusion choisi dans le tchat
+            (public, MJ seulement, aveugle, pour soi).
+          </p>
+        </div>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    sort: 300000
+    ownership:
+      default: -1
+    flags: {}
+    _key: '!journal.pages!GuideJoueursDG01.H6d2D2QVYtF1Kwbx'
+  - _id: EDrxwaqLnf5XCESY
+    name: Combat et macros
+    type: text
+    title:
+      show: false
+      level: 1
+    image: {}
+    text:
+      format: 1
+      content: |-
+        <div class="dg-guide">
+          <h2>Le suivi de combat</h2>
+          <div class="guide-row">
+            <div class="guide-image guide-image-narrow"><img src="systems/dangerousgary/assets/guide/combat.webp" alt="Suivi de combat" /></div>
+            <div>
+              <p>
+                Dangerous Gary n'utilise pas de jet d'initiative : les donjexeurs agissent avant les Monstres. Le suivi de combat du système applique cette règle tout seul.
+              </p>
+              <ul>
+                <li>
+                  Les boutons de jet d'initiative et la valeur d'initiative ne sont pas affichés. Quand un combattant est ajouté au combat (un MJ doit être connecté), sa place
+                  est calculée : les <strong>Personnages</strong> d'abord, du plus <strong>dextre</strong> au moins dextre, puis les <strong>Rencontres</strong>, dans un ordre
+                  aléatoire.
+                </li>
+                <li>
+                  Le poing <i class="fas fa-fist-raised"></i> marque un combattant comme <strong>ayant joué</strong> : il descend en bas de la liste et s'estompe. Un joueur
+                  peut marquer ses personnages, sans pouvoir revenir en arrière.
+                </li>
+                
+                <li>
+                  Il n'y a pas de boutons de tour précédent ou suivant. Un <strong>clic</strong> sur un combattant sélectionne son token et centre la vue sur lui.
+                </li>
+                <li>
+                  Le bouton <strong>Round suivant</strong> <i class="fa-solid fa-forward-step"></i> reste grisé tant que tous les combattants (hors vaincus) n'ont pas
+                  joué.
+                </li>
+                <li>
+                  Au <strong>round suivant</strong>, toutes les marques « a joué » sont effacées et l'ordre est recalculé : les Personnages selon leur Dextérité actuelle, les
+                  Rencontres de nouveau au hasard.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <h2>Les effets continus</h2>
+          <p>
+            Certains effets durent : une mâchoire verrouillée qui inflige des dégâts à chaque round, un drain de Force ou d'expérience, des flammes. Ils sont posés sur le
+            token par certaines attaques de Monstre. Une icône les signale sur le token, et la
+            fiche du Personnage ou de la Rencontre les liste sous son en-tête.
+          </p>
+          <p>
+            À chaque <strong>Round suivant</strong>, le système publie une carte « Round N : effets continus » qui liste, pour chaque combattant non vaincu, ses effets
+            continus. Pour chaque ligne,
+            le MJ applique l'effet (dégâts avec armure déduite, perte de caractéristique ou d'XP) ou y met fin.
+          </p>
+          
+          <p class="guide-astuce">
+            Vous voyez sur la carte les lignes de vos personnages, pas celles des Rencontres. Rien n'est appliqué sans le clic du MJ : un personnage libéré entre
+            deux rounds n'encaisse pas de dégâts par erreur.
+          </p>
+
+          <h2>La barre de macros</h2>
+          <div class="guide-image"><img src="systems/dangerousgary/assets/guide/barre-macros.webp" alt="Macros créées par glisser-déposer" /></div>
+          <p>Faites glisser un élément d'une fiche dans la barre de macros pour créer un raccourci :</p>
+          <table class="guide-table">
+            <tr>
+              <th>Élément glissé</th>
+              <th>Clic</th>
+              <th><kbd>Maj</kbd>+clic</th>
+            </tr>
+            <tr>
+              <td>Nom d'une caractéristique (FOR, DEX, VOL)</td>
+              <td>Sauvegarde</td>
+              <td>Sauvegarde de classe</td>
+            </tr>
+            <tr>
+              <td>Arme (ligne de l'équipement avec des dégâts)</td>
+              <td>Jet de dégâts</td>
+              <td>Options de dégâts (contrainte, exaltée)</td>
+            </tr>
+            
+            <tr>
+              <td>Icône de repos (en-tête de la fiche)</td>
+              <td colspan="2">Applique ce repos (Pause, Repos, Repos sécurisé ou médicalisé)</td>
+            </tr>
+            <tr>
+              <td>Talent (onglet Classes et Talents)</td>
+              <td colspan="2">Sauvegarde de classe du talent, avec perte de points de vie en cas d'échec</td>
+            </tr>
+          </table>
+          <p>
+            La macro porte le nom de l'élément suivi de celui du personnage, par exemple « Pistolet (Brenda) ». Si une macro de ce nom existe déjà, elle est réutilisée au lieu
+            d'être dupliquée.
+          </p>
+          
+        </div>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    system: {}
+    sort: 400000
+    ownership:
+      default: -1
+    flags: {}
+    _key: '!journal.pages!GuideJoueursDG01.EDrxwaqLnf5XCESY'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_key: '!journal!GuideJoueursDG01'

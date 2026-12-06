@@ -23,13 +23,25 @@
   "packs": [
     {
       "name": "guide",
-      "label": "Guide du système",
+      "label": "Guide du système (MJ)",
       "system": "dangerousgary",
       "path": "packs/guide",
       "type": "JournalEntry",
       "ownership": {
         "PLAYER": "NONE",
         "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "guide-joueurs",
+      "label": "Guide du système",
+      "system": "dangerousgary",
+      "path": "packs/guide-joueurs",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "TRUSTED": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },

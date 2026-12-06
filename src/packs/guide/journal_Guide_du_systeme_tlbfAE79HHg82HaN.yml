@@ -1,5 +1,5 @@
 _id: tlbfAE79HHg82HaN
-name: Guide du système
+name: Guide du système (MJ)
 pages:
   - _id: nU5S7qoXnx7VCATH
     name: Introduction
@@ -53,15 +53,24 @@ pages:
           <div class="guide-row">
             <div class="guide-image guide-image-narrow"><img src="systems/dangerousgary/assets/guide/compendiums.webp" alt="Compendiums du système" /></div>
             <div>
-              <p>Le système fournit deux compendiums :</p>
+              <p>Le système fournit ces compendiums :</p>
               <ul>
                 <li>
-                  <strong>Guide du système</strong> : ce guide. Par défaut, seul le MJ (et les assistants) y a accès ; pour l'ouvrir aux joueurs, faites un clic
+                  <strong>Guide du système (MJ)</strong> : ce guide. Par défaut, seul le MJ (et les assistants) y a accès ; pour l'ouvrir aux joueurs, faites un clic
                   droit sur le compendium, choisissez <strong>Configurer les droits</strong> et donnez-leur le niveau Observateur.
+                </li>
+                <li>
+                  <strong>Guide du système</strong> : les seules pages utiles aux joueurs (le Personnage, Classes, talents et artefacts, Jets et messages, Combat et macros),
+                  ouvertes à tous en lecture, sans les passages destinés au MJ. La page des classes n'y est visible des joueurs que si le réglage <strong>Classes et
+                  Talents</strong> est actif. Les renvois vers les pages réservées au MJ y apparaissent sans lien.
                 </li>
                 <li>
                   <strong>Talents</strong> : les talents des neuf classes, du niveau 1 au niveau 9, rangés dans un dossier par classe. Par défaut, seuls le MJ, les joueurs de
                   confiance (en lecture) et les assistants (en écriture) y ont accès.
+                </li>
+                <li>
+                  <strong>Talents (MJ)</strong> : les neuf talents de l'<strong>Assassin</strong>, classe réservée aux PNJ, dans un dossier Assassin. Seuls le MJ et les
+                  assistants y ont accès.
                 </li>
               </ul>
               <p>Faites glisser un talent du compendium sur une fiche de Personnage pour l'ajouter (voir @UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.mdWehQH6tzWz2xyA]{Classes, talents et artefacts}).</p>
@@ -321,7 +330,8 @@ pages:
             </div>
           </div>
           <p class="guide-astuce">
-            La protection d'une armure est indicative : elle n'est pas déduite automatiquement des dégâts. Retirez-la à la main des dégâts subis par le donjexeur.
+            La protection des armures <strong>équipées</strong> est déduite des dégâts quand le token du donjexeur est ciblé (voir @UUID[Compendium.dangerousgary.guide.JournalEntry.tlbfAE79HHg82HaN.JournalEntryPage.H6d2D2QVYtF1Kwbx]{Jets et messages}). Sans cible, retirez-la à
+            la main des dégâts subis.
           </p>
         </div>
     video:
@@ -425,7 +435,7 @@ pages:
             Disparition.
           </p>
           <p>
-            La case <strong>Donjon</strong> <i class="fas fa-dungeon"></i>, à droite de la jauge, indique que le personnage est dans un Donjon. Elle se coche dans les deux
+            La case <i class="fas fa-dungeon"></i> <strong>Dans un Donjon</strong>, à droite de la jauge, indique que le personnage est dans un Donjon. Elle se coche dans les deux
             modes, à l'entrée et à la sortie du Donjon ; une pastille « Dans un Donjon » s'affiche alors dans l'en-tête de la fiche, et une pastille
             violette <i class="fas fa-dungeon"></i> en haut à droite du token, visible de tous.
             Elle conditionne deux règles :

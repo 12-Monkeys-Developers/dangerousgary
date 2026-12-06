@@ -27,7 +27,7 @@ Ce système est développé par Kristov.
 
 ## Général
 
-  - Guide du système : compendium « Guide du système », illustré, qui présente les fiches, les jets, le combat et les macros
+  - Guide du système : compendium « Guide du système (MJ) », illustré, qui présente les fiches, les jets, le combat et les macros, réservé au MJ ; compendium « Guide du système », ouvert aux joueurs, avec les seules pages qui les concernent (personnage, classes, jets, combat et macros ; la page des classes suit le réglage « Classes et Talents »)
   - Localisation : anglais et français
   - Token lié automatiquement pour les personnages, avec vision activée
   - PV et FOR affichés sur les barres du token (attribut primaire et secondaire)
