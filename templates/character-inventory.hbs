@@ -9,6 +9,7 @@
         <details>
           <summary>
             <span>
+              {{#if item.listIcon}}<img class="item-list-icon" src="{{item.listIcon}}" alt="" data-action="edit" data-item-id="{{item.id}}" data-tooltip="{{localize 'DANGEROUSGARY.OpenSheet'}}" data-tooltip-direction="UP" />{{/if}}
               <span class="item-name" data-tooltip-html="{{item.enrichedDescription}}">
                 {{item.name}}
               </span>
@@ -58,7 +59,7 @@
         <details>
           <summary>
             <span>
-              <i class="fas fa-gem artefact-icon"></i>
+              {{#if item.listIcon}}<img class="item-list-icon" src="{{item.listIcon}}" alt="" data-action="edit" data-item-id="{{item.id}}" data-tooltip="{{localize 'DANGEROUSGARY.OpenSheet'}}" data-tooltip-direction="UP" />{{else}}<i class="fas fa-gem artefact-icon" data-action="edit" data-item-id="{{item.id}}" data-tooltip="{{localize 'DANGEROUSGARY.OpenSheet'}}" data-tooltip-direction="UP"></i>{{/if}}
               <span class="item-name" data-tooltip-html="{{item.artefactData.tooltip}}">{{item.name}}</span>
               <span class="artefact-classes">
                 {{#each item.artefactData.allowedClassLabels as |cls|}}

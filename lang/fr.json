@@ -282,6 +282,7 @@
     "Attacks": "Attaques",
     "Add": "Ajouter",
     "Edit": "Modifier",
+    "OpenSheet": "Ouvrir la fiche",
     "Delete": "Supprimer",
     "DeleteShiftHint": "Maj+Clic : supprimer sans confirmation",
     "Warnings": {

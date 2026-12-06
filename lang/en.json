@@ -282,6 +282,7 @@
     "Attacks": "Attacks",
     "Add": "Add",
     "Edit": "Edit",
+    "OpenSheet": "Open the sheet",
     "Delete": "Delete",
     "DeleteShiftHint": "Shift+Click: delete without confirmation",
     "RollStrength": "Roll Strength save",

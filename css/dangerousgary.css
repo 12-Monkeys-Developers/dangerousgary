@@ -408,6 +408,23 @@
   background: transparent;
   color: #000;
 }
+.dangerousgary.actor.character .character-items-list .item summary > span,
+.dangerousgary.actor.character .character-artefacts-list .artefact-item summary > span {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 6px;
+  min-width: 0;
+}
+.dangerousgary.actor.character .item-list-icon {
+  display: inline-block;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  object-fit: contain;
+  border: none;
+}
 .dangerousgary.actor.character .character-items-list {
   display: grid;
   grid-template-columns: 1fr 1px 1fr;
@@ -480,6 +497,7 @@
   align-items: center;
 }
 .dangerousgary.actor.character .character-artefacts-list .artefact-item .artefact-icon {
+  cursor: pointer;
   color: var(--dg-text-red);
   margin-right: 6px;
 }
@@ -577,6 +595,7 @@
   width: 80px;
   height: 80px;
   flex: 0 0 80px;
+  object-fit: contain;
   border: 2px solid var(--dg-text-red);
 }
 .dangerousgary.actor.encounter .encounter-header .encounter-details {
@@ -595,7 +614,6 @@
   width: 100%;
 }
 .dangerousgary.actor.encounter .encounter-stats {
-  object-fit: contain;
   display: flex;
   gap: 15px;
   align-items: center;
@@ -785,6 +803,7 @@
   width: 60px;
   height: 60px;
   flex: 0 0 60px;
+  object-fit: contain;
   border: 2px solid var(--dg-text-red);
 }
 .dangerousgary.item.equipment .item-main .header input {
@@ -803,7 +822,6 @@
   background: var(--dg-box-bg) url("/systems/dangerousgary/assets/fond_gris.webp") center / cover no-repeat;
   border: 1px solid var(--dg-border-color);
   padding: 10px 15px;
-  object-fit: contain;
   box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.6);
   border-radius: 5px;
 }
@@ -919,6 +937,7 @@
   width: 60px;
   height: 60px;
   flex: 0 0 60px;
+  object-fit: contain;
   border: 2px solid var(--dg-text-red);
 }
 .dangerousgary.item.attack .attack-main .header input {
@@ -937,7 +956,6 @@
   background: var(--dg-box-bg) url("/systems/dangerousgary/assets/fond_gris.webp") center / cover no-repeat;
   border: 1px solid var(--dg-border-color);
   padding: 10px 15px;
-  object-fit: contain;
   box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.6);
   border-radius: 5px;
 }
@@ -1078,6 +1096,7 @@
   width: 60px;
   height: 60px;
   flex: 0 0 60px;
+  object-fit: contain;
   border: 2px solid var(--dg-text-red);
 }
 .dangerousgary.item.talent .talent-main .header input {
@@ -1096,7 +1115,6 @@
   background: var(--dg-box-bg) url("/systems/dangerousgary/assets/fond_gris.webp") center / cover no-repeat;
   border: 1px solid var(--dg-border-color);
   padding: 10px 15px;
-  object-fit: contain;
   box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.6);
   border-radius: 5px;
 }
@@ -1186,6 +1204,7 @@
   width: 60px;
   height: 60px;
   flex: 0 0 60px;
+  object-fit: contain;
   border: 2px solid var(--dg-text-red);
 }
 .dangerousgary.item.artefact .artefact-main .header input {
@@ -1204,7 +1223,6 @@
   background: var(--dg-box-bg) url("/systems/dangerousgary/assets/fond_gris.webp") center / cover no-repeat;
   border: 1px solid var(--dg-border-color);
   padding: 10px 15px;
-  object-fit: contain;
   box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.6);
   border-radius: 5px;
 }

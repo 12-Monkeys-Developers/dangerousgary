@@ -110,12 +110,17 @@ export default class DangerousGaryCharacterSheet extends DangerousGaryBaseActorS
         context.tab = context.tabs.inventory
         context.items = []
         context.artefacts = []
+        // Image propre à l'objet (pas l'image par défaut) : affichée en icône devant son nom
+        const defaultIcons = new Set(["icons/svg/item-bag.svg", Item.implementation.DEFAULT_ICON])
+        const listIcon = (item) => (item.img && !defaultIcons.has(item.img) ? item.img : null)
         for (const item of this.actor.itemTypes.equipment) {
+          item.listIcon = listIcon(item)
           item.enrichedDescription = await foundry.applications.ux.TextEditor.implementation.enrichHTML(visibleAssassinHtml(item.system.description), { async: true })
           context.items.push(item)
         }
         if (context.enableClasses) {
           for (const item of this.actor.itemTypes.artefact ?? []) {
+            item.listIcon = listIcon(item)
             item.enrichedDescription = await foundry.applications.ux.TextEditor.implementation.enrichHTML(visibleAssassinHtml(item.system.description), { async: true })
             const bestClassLevel = item.system.bestClassLevel(this.document)
             const allowedClassLabels = item.system.visibleClasses().map((key) => game.i18n.localize(`DANGEROUSGARY.Talent.Classes.${key}`))
@@ -337,6 +342,8 @@ export default class DangerousGaryCharacterSheet extends DangerousGaryBaseActorS
    * @param {HTMLElement} target - the capturing HTML element which defined a [data-action]
    */
   static #onItemEdit(event, target) {
+    // Clic sur l'icône d'un objet, dans le résumé d'un <details> : ouvrir la fiche sans déplier la ligne
+    event.preventDefault()
     const itemId = target.getAttribute("data-item-id")
     const item = this.actor.items.get(itemId)
     item.sheet.render(true)
@@ -418,6 +425,10 @@ export default class DangerousGaryCharacterSheet extends DangerousGaryBaseActorS
   static async #onEditImage(event, target) {
     const attr = target.dataset.edit
     const current = foundry.utils.getProperty(this.document, attr)
+    // Mode Lecture : l'image s'ouvre en grand (fenêtre standard de Foundry) ; on ne la change qu'en mode Écriture
+    if (this.isPlayMode) {
+      return new foundry.applications.apps.ImagePopout({ src: current, uuid: this.document.uuid, window: { title: this.document.name } }).render({ force: true })
+    }
     const { img } = this.document.constructor.getDefaultArtwork?.(this.document.toObject()) ?? {}
     const fp = new FilePicker({
       current,
@@ -425,10 +436,6 @@ export default class DangerousGaryCharacterSheet extends DangerousGaryBaseActorS
       redirectToRoot: img ? [img] : [],
       callback: (path) => {
         this.document.update({ [attr]: path })
-    // Mode Lecture : l'image s'ouvre en grand (fenêtre standard de Foundry) ; on ne la change qu'en mode Écriture
-    if (this.isPlayMode) {
-      return new foundry.applications.apps.ImagePopout({ src: current, uuid: this.document.uuid, window: { title: this.document.name } }).render({ force: true })
-    }
       },
       top: this.position.top + 40,
       left: this.position.left + 10,

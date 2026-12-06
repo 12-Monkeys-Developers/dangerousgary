@@ -347,6 +347,26 @@
     }
   }
 
+  // Image propre d'un équipement ou d'un artefact, en icône devant son nom, sur la même ligne
+  .character-items-list .item summary > span,
+  .character-artefacts-list .artefact-item summary > span {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0 6px;
+    min-width: 0;
+  }
+
+  .item-list-icon {
+    display: inline-block;
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+    flex: none;
+    object-fit: contain;
+    border: none;
+  }
+
   .character-items-list {
     display: grid;
     grid-template-columns: 1fr 1px 1fr;
@@ -433,6 +453,7 @@
       }
 
       .artefact-icon {
+        cursor: pointer;
         color: var(--dg-text-red);
         margin-right: 6px;
       }
