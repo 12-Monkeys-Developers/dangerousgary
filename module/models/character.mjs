@@ -89,11 +89,23 @@ export default class DangerousGaryCharacterData extends foundry.abstract.TypeDat
    * Prend un repos et l'annonce dans le tchat, avec les PV et caractéristiques avant / après.
    * Une caractéristique remontée au-dessus de 0 perd son état posé automatiquement (Actor#_onUpdate).
    * @param {"short"|"full"|"secure"|"medical"} type Le repos.
+   * @param {object} [options]
+   * @param {boolean} [options.confirm] Demander confirmation avant de l'appliquer (par défaut oui).
    * @returns {Promise<ChatMessage|undefined>} Le message du tchat.
    */
-  async rest(type) {
+  async rest(type, { confirm = true } = {}) {
     const rest = DangerousGaryCharacterData.RESTS[type]
     if (!rest) return
+    // Confirmation avant d'appliquer la pause ou le repos (fiche, macros) ; { confirm: false } pour s'en passer
+    if (confirm) {
+      const label = game.i18n.localize(rest.label)
+      const ok = await foundry.applications.api.DialogV2.confirm({
+        window: { title: label, icon: rest.icon },
+        content: `<p>${game.i18n.format(`DANGEROUSGARY.Rest.Title.${type}`, { name: foundry.utils.escapeHTML(this.parent.name) })} ?</p><p>${game.i18n.localize(`DANGEROUSGARY.Rest.Hint.${type}`)}.</p>`,
+        rejectClose: false,
+      })
+      if (!ok) return
+    }
     const lines = [{ key: "hp", before: this.hp.value, after: this.hp.max }]
     for (const key of ["str", "dex", "wil"]) {
       const { value, max } = this.abilities[key]

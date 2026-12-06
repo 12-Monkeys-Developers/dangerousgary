@@ -1,5 +1,6 @@
 # 1.4.5
 
+- Repos : la pause et les repos demandent une confirmation dans une fenêtre, depuis la fiche comme depuis une macro
 - Tchat : la carte d'une sauvegarde de classe affiche « Sauvegarde de classe » sur une ligne et la caractéristique avec sa valeur sur la suivante ; le résultat du jet ne se coupe plus sur deux lignes
 - Technique : l'utilisation d'une capacité d'artefact devient une méthode publique de l'acteur, actor.useArtefactCapacity(itemId, capacityKey), utilisée par la fiche de personnage et utilisable par les modules (HUD…)
 - Onglet Classes et Talents : chaque classe a une icône, l'objet de son représentant dans le livre à la couleur de sa robe ; le libellé « Talents » disparaît, les talents sont en retrait sous le nom de leur classe, et le dé de chaque talent est aligné sous la valeur du niveau
