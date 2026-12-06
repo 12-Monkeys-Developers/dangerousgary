@@ -1665,15 +1665,20 @@
   gap: 8px;
 }
 .dice-roll .roll-label {
+  min-width: 0;
   font-size: 1.1em;
   font-weight: bold;
+  text-align: center;
   color: #222;
 }
 .dice-roll .roll-total {
+  flex: none;
   font-size: 1.4em;
   font-weight: bold;
+  white-space: nowrap;
 }
 .dice-roll .roll-icon {
+  flex: none;
   font-size: 1.3em;
 }
 .dice-roll .roll-icon.success {

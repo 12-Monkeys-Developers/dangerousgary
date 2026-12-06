@@ -315,8 +315,8 @@
     "HasActed": "Has acted",
     "Roll": {
       "SaveRoll": "{ability} Saving Throw ({value})",
-      "ClassSaveRoll": "{ability} Class Saving Throw ({value})",
-      "ClassSaveRollOsmose": "{ability} Class Saving Throw ({value} + {bonus} Osmosis)",
+      "ClassSaveRoll": "Class Saving Throw<br>{ability} ({value})",
+      "ClassSaveRollOsmose": "Class Saving Throw<br>{ability} ({value} + {bonus} Osmosis)",
       "ShockSaveRoll": "{ability} Saving Throw against unconsciousness ({value})",
       "Success": "Success",
       "Failure": "Failure",

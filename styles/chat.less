@@ -74,17 +74,23 @@
   }
 
   .roll-label {
+    min-width: 0;
     font-size: 1.1em;
     font-weight: bold;
+    text-align: center;
     color: #222;
   }
 
+  // Le total et les icônes ne se coupent jamais : « 13 » reste sur une ligne
   .roll-total {
+    flex: none;
     font-size: 1.4em;
     font-weight: bold;
+    white-space: nowrap;
   }
 
   .roll-icon {
+    flex: none;
     font-size: 1.3em;
 
     &.success {

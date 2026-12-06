@@ -315,8 +315,8 @@
     "HasActed": "A joué",
     "Roll": {
       "SaveRoll": "Sauvegarde de {ability} ({value})",
-      "ClassSaveRoll": "Sauvegarde de classe {ability} ({value})",
-      "ClassSaveRollOsmose": "Sauvegarde de classe {ability} ({value} + {bonus} Osmose)",
+      "ClassSaveRoll": "Sauvegarde de classe<br>{ability} ({value})",
+      "ClassSaveRollOsmose": "Sauvegarde de classe<br>{ability} ({value} + {bonus} Osmose)",
       "ShockSaveRoll": "Sauvegarde de {ability} contre l’inconscience ({value})",
       "Success": "Succès",
       "Failure": "Échec",
