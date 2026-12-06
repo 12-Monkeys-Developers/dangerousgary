@@ -76,6 +76,10 @@ export default class DangerousGaryItemSheet extends DangerousGaryBaseItemSheet {
   static async #onEditImage(event, target) {
     const attr = target.dataset.edit;
     const current = foundry.utils.getProperty(this.document, attr);
+    // Mode Lecture : l'image s'ouvre en grand (fenêtre standard de Foundry) ; on ne la change qu'en mode Écriture
+    if (this.isPlayMode) {
+      return new foundry.applications.apps.ImagePopout({ src: current, uuid: this.document.uuid, window: { title: this.document.name } }).render({ force: true })
+    }
     const { img } =
       this.document.constructor.getDefaultArtwork?.(this.document.toObject()) ??
       {};

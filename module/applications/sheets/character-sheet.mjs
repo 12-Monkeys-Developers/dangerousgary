@@ -425,6 +425,10 @@ export default class DangerousGaryCharacterSheet extends DangerousGaryBaseActorS
       redirectToRoot: img ? [img] : [],
       callback: (path) => {
         this.document.update({ [attr]: path })
+    // Mode Lecture : l'image s'ouvre en grand (fenêtre standard de Foundry) ; on ne la change qu'en mode Écriture
+    if (this.isPlayMode) {
+      return new foundry.applications.apps.ImagePopout({ src: current, uuid: this.document.uuid, window: { title: this.document.name } }).render({ force: true })
+    }
       },
       top: this.position.top + 40,
       left: this.position.left + 10,

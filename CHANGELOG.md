@@ -1,5 +1,6 @@
 # 1.4.5
 
+- Fiches Personnage, Rencontre et d'objet (équipement, attaque, talent, artefact) : en mode Lecture, un clic sur le portrait ou l'image l'ouvre en grand (fenêtre d'image de Foundry, partageable par le MJ) ; on ne le change qu'en mode Écriture
 - Fiches Personnage, Rencontre et d'objet (artefact, équipement, attaque, talent) : le portrait ou l'image de l'en-tête garde ses proportions au lieu d'être écrasé dans le carré
 
 # 1.4.4
