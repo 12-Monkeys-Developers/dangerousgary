@@ -1,0 +1,464 @@
+{
+  "TYPES": {
+    "Actor": {
+      "character": "Personaje",
+      "encounter": "Encuentro"
+    },
+    "Item": {
+      "equipment": "Equipo",
+      "attack": "Ataque",
+      "talent": "Talento",
+      "artefact": "Artefacto"
+    }
+  },
+  "DANGEROUSGARY": {
+    "Character": {
+      "FIELDS": {
+        "inDungeon": {
+          "label": "En una Mazmorra"
+        },
+        "biography": {
+          "label": "Biografía",
+          "hint": "Una breve descripción de tu personaje."
+        },
+        "hp": {
+          "label": "Puntos de Vida",
+          "hint": "La cantidad de daño que tu personaje puede sufrir antes de morir."
+        },
+        "xp": {
+          "label": "Puntos de experiencia"
+        },
+        "perkName": {
+          "label": "Nombre de la ventaja"
+        },
+        "shortDescription": {
+          "label": "Descripción corta"
+        },
+        "equipmentPoints": {
+          "label": "Puntos de equipo"
+        },
+        "equipmentMisc": {
+          "label": "Equipo diverso"
+        },
+        "perk": {
+          "label": "Ventaja"
+        },
+        "specialties": {
+          "label": "Especialidades",
+          "first": { "label": "Especialidad 1" },
+          "second": { "label": "Especialidad 2" },
+          "third": { "label": "Especialidad 3" }
+        },
+        "str": {
+          "label": "Fuerza",
+          "hint": "La fuerza de tu personaje."
+        },
+        "dex": {
+          "label": "Destreza",
+          "hint": "La agilidad de tu personaje."
+        },
+        "wil": {
+          "label": "Voluntad",
+          "hint": "La voluntad de tu personaje."
+        }
+      }
+    },
+    "Encounter": {
+      "FIELDS": {
+        "regeneration": {
+          "label": "Regeneración",
+          "hint": "PV recuperados en cada cambio de ronda: un número o un dado (3, 1d6). Vacío: sin regeneración."
+        },
+        "attacksAgainst": {
+          "label": "Ataques contra él",
+          "hint": "Tipo impuesto a los ataques que apuntan a este encuentro. Cámbialo según la situación (en vuelo, a oscuras, inmovilizado…)."
+        },
+        "damageReduction": {
+          "label": "Daño recibido",
+          "hint": "Dividido por dos (antes de la armadura), o el atacante tira dos dados de daño y se queda con el más bajo."
+        },
+        "terror": {
+          "label": "Aura de terror",
+          "hint": "Los ataques de los mazmorreadores de este nivel o inferior son restringidos. 0: sin aura. El nivel de un mazmorreador es su nivel más alto entre sus clases."
+        },
+        "description": {
+          "label": "Descripción",
+          "hint": "Una breve descripción del encuentro."
+        },
+        "hp": {
+          "label": "Puntos de Vida",
+          "hint": "La cantidad de daño que el encuentro puede sufrir antes de morir."
+        },
+        "str": {
+          "label": "Fuerza",
+          "hint": "La fuerza del encuentro."
+        },
+        "dex": {
+          "label": "Destreza",
+          "hint": "La agilidad del encuentro."
+        },
+        "wil": {
+          "label": "Voluntad",
+          "hint": "La voluntad del encuentro."
+        },
+        "armour": {
+          "label": "Armadura"
+        },
+        "powers": {
+          "label": "Poderes"
+        }
+      }
+    },
+    "Equipment": {
+      "FIELDS": {
+        "subType": {
+          "label": "Tipo"
+        },
+        "description": {
+          "label": "Descripción"
+        },
+        "armour": {
+          "label": "Protección"
+        },
+        "damageFormula": {
+          "label": "Daño"
+        },
+        "equipped": {
+          "label": "Equipado"
+        },
+        "bulky": {
+          "label": "Voluminoso"
+        },
+        "criticalDamage": {
+          "label": "Daño crítico"
+        },
+        "weaponCategory": {
+          "label": "Categoría"
+        }
+      },
+      "SubType": {
+        "weapon": "Arma",
+        "armour": "Armadura",
+        "equipment": "Equipo"
+      },
+      "WeaponCategory": {
+        "melee": "Cuerpo a cuerpo",
+        "meleeWeapons": "Armas cuerpo a cuerpo",
+        "rangedWeapons": "Armas a distancia",
+        "greatMeleeWeapons": "Grandes armas cuerpo a cuerpo",
+        "handguns": "Armas cortas",
+        "warWeapons": "Armas de guerra",
+        "rifles": "Fusiles",
+        "other": "Otras"
+      }
+    },
+    "Talent": {
+      "NoClasses": "Todavía no hay talentos. Pasa la ficha a modo edición para añadirlos.",
+      "Edit": "Editar este talento",
+      "Delete": "Eliminar este talento",
+      "SpecialHint": "Talento especial (*): puede usarse en un turno distinto al del mazmorreador y/o además de otra acción (ataque, uso de un Talento o de un Artefacto). Atención: solo se puede usar un Talento con asterisco (*) por ronda.",
+      "FIELDS": {
+        "talentClass": {
+          "label": "Clase"
+        },
+        "level": {
+          "label": "Nivel"
+        },
+        "description": {
+          "label": "Descripción"
+        },
+        "special": {
+          "label": "Especial"
+        }
+      },
+      "Classes": {
+        "cleric": "Clérigo",
+        "fighter": "Guerrero",
+        "paladin": "Paladín",
+        "druid": "Druida",
+        "monk": "Monje",
+        "thief": "Ladrón",
+        "bard": "Bardo",
+        "mage": "Mago",
+        "ranger": "Explorador",
+        "assassin": "Asesino"
+      }
+    },
+    "Attack": {
+      "FIELDS": {
+        "description": {
+          "label": "Descripción"
+        },
+        "damageFormula": {
+          "label": "Daño"
+        },
+        "criticalDamage": {
+          "label": "Daño crítico",
+          "hint": "Con el resultado máximo, el dado de daño se vuelve a tirar una vez y se suma."
+        },
+        "ignoreArmour": {
+          "label": "Ignora la armadura"
+        },
+        "triggers": {
+          "label": "Efectos especiales"
+        }
+      }
+    },
+    "Labels": {
+      "abilities": "Características",
+      "current": "actual",
+      "max": "máx",
+      "short": {
+        "xp": "PX",
+        "hp": "PV",
+        "str": "FUE",
+        "dex": "DES",
+        "wil": "VOL",
+        "biography": "Bio"
+      },
+      "suffix": {
+        "str": "rza",
+        "dex": "treza",
+        "wil": "untad"
+      },
+      "long": {
+        "hp": "Puntos de vida",
+        "str": "Fuerza",
+        "dex": "Destreza",
+        "wil": "Voluntad",
+        "xp": "Puntos de experiencia",
+        "equipmentPoints": "Puntos de equipo",
+        "perk": "Ventaja",
+        "specialties": "Especialidades",
+        "biography": "Biografía",
+        "inventory": "Equipo",
+        "armour": "Armadura",
+        "shortRest": "Respiro",
+        "fullRest": "Descanso",
+        "secureRest": "Descanso seguro",
+        "medicalRest": "Descanso médico",
+        "damage": "daño",
+        "classes": "Clases y Talentos",
+        "talents": "Talentos",
+        "osmose": "Ósmosis",
+        "miscEquipment": "Varios"
+      },
+      "details": "Detalles"
+    },
+    "Settings": {
+      "enableClasses": {
+        "name": "Clases y Talentos",
+        "hint": "Permite a los jugadores acceder a la pestaña Clases y Talentos de la ficha de personaje."
+      },
+      "revealArtefactCapacities": {
+        "name": "Revelar las capacidades de los artefactos",
+        "hint": "Marcado: un jugador ve todas las capacidades de los artefactos que posee. Desmarcado: solo ve aquellas para las que tiene nivel suficiente en una clase necesaria."
+      }
+    },
+    "Artefact": {
+      "Weapon": "Arma",
+      "CapacityDamage": "Daño",
+      "DamageText": "Daño: {formula}",
+      "WeaponDamageOrigin": "Arma del artefacto",
+      "CapacityDamageOrigin": "Capacidad de nivel {level}",
+      "FormulaHint": "Si el artefacto es un arma: fórmula de su daño. Las fórmulas (arma y capacidades) aceptan las características del portador: @for, @dex, @vol (actuales), @formax, @dexmax, @volmax (máximos), por ejemplo ceil(@vol/2).",
+      "Unusable": "No posees ninguna de las clases necesarias para usar el artefacto",
+      "FIELDS": {
+        "damageFormula": { "label": "Daño" },
+        "criticalDamage": { "label": "Daño crítico" },
+        "description": { "label": "Descripción" },
+        "allowedClasses": { "label": "Clases necesarias" },
+        "artefactCapacities": { "label": "Capacidades" }
+      },
+      "AddCapacity": "Añadir una capacidad",
+      "RemoveCapacity": "Quitar esta capacidad",
+      "UseCapacity": "Usar esta capacidad",
+      "LevelAbbr": "Niv.",
+      "RequiredLevel": "Nivel requerido",
+      "CapacityLocked": "Nivel de clase insuficiente para desbloquear esta capacidad"
+    },
+    "SheetModeEdit": "Alternar entre el modo edición y el modo lectura",
+    "NewArtefact": "Nuevo Artefacto",
+    "Attacks": "Ataques",
+    "Add": "Añadir",
+    "Edit": "Modificar",
+    "OpenSheet": "Abrir la ficha",
+    "Delete": "Eliminar",
+    "DeleteShiftHint": "Mayús+Clic: eliminar sin confirmación",
+    "Warnings": {
+      "DuplicateTalent": "{name}: el personaje ya posee este talento.",
+      "TalentLowerLevels": "{name} (nivel {level}): deben haberse tomado todos los talentos de nivel inferior en {className}.",
+      "TalentDropEditMode": "Pasa la ficha a modo edición para añadir un talento.",
+      "ItemDropEditMode": "Pasa la ficha a modo edición para añadir equipo."
+    },
+    "RollClassSave": "Tirar la salvación de clase",
+    "Dialog": {
+      "DamageOptions": "Opciones de daño",
+      "AttackType": "Tipo de ataque",
+      "Normal": "Normal",
+      "Constrained": "Atenuado (1d4)",
+      "Exalted": "Potenciado (daño máx.)"
+    },
+    "RollDamage": "Tirar el Daño",
+    "RollDamageTooltip": "Clic: Tirar el daño<br>Mayús+Clic: Opciones (restringido/exaltado)",
+    "RollStrength": "Tirar Fuerza",
+    "RollStrengthTooltip": "Clic: Tirada de Fuerza<br>Mayús+Clic: Tirada de clase (máx)",
+    "RollDexterity": "Tirar Destreza",
+    "RollDexterityTooltip": "Clic: Tirada de Destreza<br>Mayús+Clic: Tirada de clase (máx)",
+    "RollWillpower": "Tirar Voluntad",
+    "RollWillpowerTooltip": "Clic: Tirada de Voluntad<br>Mayús+Clic: Tirada de clase (máx)",
+    "NewAttack": "Nuevo Ataque",
+    "NewEquipment": "Nuevo Equipo",
+    "NewTalent": "Nuevo Talento",
+    "Equip": "Equipar",
+    "Unequip": "Desequipar",
+    "HasActed": "Ha actuado",
+    "Roll": {
+      "SaveRoll": "Salvación de {ability} ({value})",
+      "ClassSaveRoll": "Salvación de clase<br>{ability} ({value})",
+      "ClassSaveRollOsmose": "Salvación de clase<br>{ability} ({value} + {bonus} Ósmosis)",
+      "ShockSaveRoll": "Salvación de {ability} contra la inconsciencia ({value})",
+      "Success": "Éxito",
+      "Failure": "Fallo",
+      "Critical": "Crítico",
+      "Fumble": "Pifia",
+      "AttackRollDamage": "Tirada de Daño de {itemName}",
+      "CriticalDamage": "Daño crítico",
+      "Constrained": "Ataque restringido",
+      "Exalted": "Ataque exaltado",
+      "IgnoreArmour": "Ignora la armadura",
+      "Unlucky": "Mala suerte: dos dados, se queda el peor",
+      "AbilitySave": "Salvación de característica",
+      "ClassSave": "Salvación de clase",
+      "TalentDamage": "-{hp} PV",
+      "TalentDamageWithStr": "-{hp} PV, -{str} FUE"
+    },
+    "Damage": {
+      "ShockAvoided": "{name} resiste el choque y sigue consciente",
+      "Shocked": "{name} sufre un choque y queda inconsciente",
+      "Halved": "Daño dividido por dos",
+      "Dealt": "{total} de daño infligido",
+      "ArmourDetail": "Armadura {armour}: {real} de daño sufrido",
+      "RealDetail": "{real} de daño sufrido",
+      "StateHp": "PV {before} → {after}",
+      "StateStr": "FUE {before} → {after}",
+      "StrengthZero": "Fuerza a 0",
+      "StrSave": "Salvación de Fuerza",
+      "StrSaveDone": "Salvación de Fuerza tirada",
+      "NotApplied": "Daño no aplicado",
+      "Apply": "Aplicar el daño",
+      "PanToToken": "Centrar la vista en el token",
+      "NoActiveGM": "Ningún DJ conectado: el daño no se aplica. El DJ podrá aplicarlo desde la tarjeta.",
+      "TargetNotFound": "{name}: objetivo no encontrado, daño no aplicado."
+    },
+    "Combat": {
+      "NextRoundLocked": "Ronda siguiente: todos los combatientes deben haber actuado"
+    },
+    "Trigger": {
+      "FormulaPlaceholder": "fórmula, p. ej. 1d6",
+      "Ongoing": "cada ronda",
+      "OngoingHint": "El efecto no se sufre de inmediato: se coloca sobre el objetivo y se propone al DJ en cada cambio de ronda, hasta que le ponga fin.",
+      "EveryHit": "en cada golpe",
+      "OnDie": "dado {range}",
+      "Name": "Nombre del efecto",
+      "Add": "Añadir un efecto especial",
+      "Remove": "Quitar este efecto",
+      "Range": "Dado",
+      "RangeHint": "Resultados del dado de daño que activan el efecto (por ejemplo 5 a 6). Déjalo vacío para un efecto en cada golpe.",
+      "Save": "Salvación",
+      "Effect": "Efecto",
+      "Text": "Precisión (estado, duración…)",
+      "RollSave": "Salvación de {ability}",
+      "Effects": {
+        "none": "Ninguno (texto)",
+        "damage": "Daño",
+        "str": "Pérdida de FUE",
+        "dex": "Pérdida de DES",
+        "wil": "Pérdida de VOL",
+        "xp": "Pérdida de PX"
+      },
+      "Summary": {
+        "heal": "+{value} PV",
+        "ongoing": "{effect} por ronda",
+        "damage": "{value} de daño",
+        "ability": "-{value} {ability}",
+        "save": "salvación de {ability}",
+        "saveOr": "salvación de {ability} o {effect}",
+        "saved": "salvación de {ability} superada"
+      }
+    },
+    "Status": {
+      "dead": "Muerto",
+      "unconscious": "Inconsciente",
+      "constrained": "Restringido",
+      "exalted": "Exaltado",
+      "unlucky": "Mala suerte",
+      "stunned": "Aturdido",
+      "slowed": "Ralentizado",
+      "blind": "Cegado",
+      "prone": "Derribado",
+      "paralysis": "Paralizado",
+      "grappled": "Agarrado",
+      "burning": "En llamas",
+      "poisoned": "Envenenado",
+      "invisible": "Invisible"
+    },
+    "Defence": {
+      "Title": "Defensas",
+      "AttacksAgainst": {
+        "normal": "Normales",
+        "constrained": "Restringidos",
+        "exalted": "Exaltados"
+      },
+      "DamageReduction": {
+        "none": "Normal",
+        "half": "Dividido por dos",
+        "lowest": "Dos dados, el más bajo"
+      },
+      "MixedTargets": "Los objetivos no tienen las mismas defensas: sus efectos sobre la tirada no se aplican. Apúntalos por separado."
+    },
+    "Ongoing": {
+      "Title": "Efectos continuos",
+      "RoundTitle": "Ronda {round}: efectos continuos",
+      "Regeneration": "Regeneración",
+      "Apply": "Aplicar",
+      "End": "Poner fin al efecto",
+      "Ended": "terminado"
+    },
+    "Assassin": {
+      "Save": "Salvación de clase Asesino",
+      "Formula": "Media, redondeada hacia abajo, de FUE, DES y VOL máximas",
+      "NpcOnly": "Asesino está reservado a los PNJ. Quita esta clase y sus talentos antes de dar la propiedad a un jugador.",
+      "Denied": "Acción no autorizada."
+    },
+    "Osmose": {
+      "Rolled": "Salvación de Ósmosis tirada",
+      "DungeonHint": "El personaje está en una Mazmorra: un 1 en una salvación obliga a una salvación de Ósmosis",
+      "InDungeon": "En una Mazmorra",
+      "Required": "Un 1 en una Mazmorra: salvación de Ósmosis obligatoria",
+      "RollButton": "Salvación de Ósmosis",
+      "Roll": "Salvación de Ósmosis (nivel {level})",
+      "Tooltip": "Salvación de Ósmosis: superada si el d20 es estrictamente mayor que el nivel más alto del mazmorreador",
+      "RollTooltip": "Tirar una salvación de Ósmosis",
+      "Gauge": "Osmotizado hasta salir de la Mazmorra: indicador {before} → {after}",
+      "Asset": "Ventaja de Ósmosis: {classes}",
+      "Or": " o ",
+      "Disappeared": "¡Desaparición! Las tres casillas estaban marcadas: la Mazmorra absorbe al mazmorreador."
+    },
+    "Rest": {
+      "Title": {
+        "short": "{name} hace una respiro",
+        "full": "{name} descansa",
+        "secure": "{name} hace un descanso seguro",
+        "medical": "{name} hace un descanso médico"
+      },
+      "Hint": {
+        "short": "PV al máximo",
+        "full": "PV al máximo, +1 FUE, DES y VOL",
+        "secure": "PV al máximo, +2 FUE, DES y VOL",
+        "medical": "PV al máximo, +3 FUE, DES y VOL"
+      },
+      "Drag": "Arrastrar a la barra de macros para crear un acceso directo"
+    }
+  }
+}

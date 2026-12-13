@@ -1,3 +1,7 @@
+# 1.5.2
+
+- Traduction espagnole de l'interface (fiches, tchat, réglages, suivi de combat) ; les compendiums (talents, guides) restent en français
+
 # 1.5.1
 
 - Fiches Personnage et Rencontre : quand la fenêtre est plus haute que l'écran (1920×1080 avec mise à l'échelle Windows, par exemple), son contenu défile avec une barre de défilement au lieu d'être coupé
