@@ -137,6 +137,7 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  overflow-y: auto;
 }
 .dangerousgary.actor.character .character-header {
   display: flex;
@@ -577,6 +578,7 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  overflow-y: auto;
 }
 .dangerousgary.actor.encounter .encounter-main {
   flex: 1;

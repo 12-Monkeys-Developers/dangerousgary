@@ -1,5 +1,6 @@
 # 1.5.1
 
+- Fiches Personnage et Rencontre : quand la fenêtre est plus haute que l'écran (1920×1080 avec mise à l'échelle Windows, par exemple), son contenu défile avec une barre de défilement au lieu d'être coupé
 - Statistiques : comptage anonyme des mondes actifs. Au chargement du monde par le MJ, le système envoie une clé aléatoire propre au monde et les versions de Foundry et du système, rien d'autre
 
 # 1.5.0
