@@ -1,3 +1,7 @@
+# 1.5.3
+
+- Amélioration de la traduction espagnole par @markirian
+
 # 1.5.2
 
 - Traduction espagnole de l'interface (fiches, tchat, réglages, suivi de combat) ; les compendiums (talents, guides) restent en français

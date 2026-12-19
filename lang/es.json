@@ -311,7 +311,7 @@
     "NewEquipment": "Nuevo Equipo",
     "NewTalent": "Nuevo Talento",
     "Equip": "Equipar",
-    "Unequip": "Desequipar",
+    "Unequip": "Despojar",
     "HasActed": "Ha actuado",
     "Roll": {
       "SaveRoll": "Salvación de {ability} ({value})",
@@ -324,8 +324,8 @@
       "Fumble": "Pifia",
       "AttackRollDamage": "Tirada de Daño de {itemName}",
       "CriticalDamage": "Daño crítico",
-      "Constrained": "Ataque restringido",
-      "Exalted": "Ataque exaltado",
+      "Constrained": "Ataque atenuado",
+      "Exalted": "Ataque potenciado",
       "IgnoreArmour": "Ignora la armadura",
       "Unlucky": "Mala suerte: dos dados, se queda el peor",
       "AbilitySave": "Salvación de característica",
@@ -390,9 +390,9 @@
     "Status": {
       "dead": "Muerto",
       "unconscious": "Inconsciente",
-      "constrained": "Restringido",
-      "exalted": "Exaltado",
-      "unlucky": "Mala suerte",
+      "constrained": "Atenuado",
+      "exalted": "Potenciado",
+      "unlucky": "desafortunado",
       "stunned": "Aturdido",
       "slowed": "Ralentizado",
       "blind": "Cegado",
@@ -407,8 +407,8 @@
       "Title": "Defensas",
       "AttacksAgainst": {
         "normal": "Normales",
-        "constrained": "Restringidos",
-        "exalted": "Exaltados"
+        "constrained": "atenuados",
+        "exalted": "potenciados"
       },
       "DamageReduction": {
         "none": "Normal",
@@ -447,10 +447,10 @@
     },
     "Rest": {
       "Title": {
-        "short": "{name} hace una respiro",
+        "short": "{name} toma una respiro",
         "full": "{name} descansa",
-        "secure": "{name} hace un descanso seguro",
-        "medical": "{name} hace un descanso médico"
+        "secure": "{name} descansa en lugar seguro",
+        "medical": "{name} guarda descanso médico"
       },
       "Hint": {
         "short": "PV al máximo",
